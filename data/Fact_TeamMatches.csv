@@ -1,0 +1,761 @@
+﻿Match ID,Week,Match Date,Day,Kick-off,Team,Opponent,Home Away,Goals For,Goals Against,Points,Result,Stadium,Referee,Attendance
+1,1,2024-08-16,Fri,20:00,Manchester Utd,Fulham,Home,1,0,3,W,Old Trafford,Robert Jones,73297
+1,1,2024-08-16,Fri,20:00,Fulham,Manchester Utd,Away,0,1,0,L,Old Trafford,Robert Jones,73297
+2,1,2024-08-17,Sat,12:30,Ipswich Town,Liverpool,Home,0,2,0,L,Portman Road Stadium,Tim Robinson,30014
+2,1,2024-08-17,Sat,12:30,Liverpool,Ipswich Town,Away,2,0,3,W,Portman Road Stadium,Tim Robinson,30014
+3,1,2024-08-17,Sat,15:00,Newcastle Utd,Southampton,Home,1,0,3,W,St James' Park,Craig Pawson,52196
+3,1,2024-08-17,Sat,15:00,Southampton,Newcastle Utd,Away,0,1,0,L,St James' Park,Craig Pawson,52196
+4,1,2024-08-17,Sat,15:00,Everton,Brighton,Home,0,3,0,L,Goodison Park,Simon Hooper,39217
+4,1,2024-08-17,Sat,15:00,Brighton,Everton,Away,3,0,3,W,Goodison Park,Simon Hooper,39217
+5,1,2024-08-17,Sat,15:00,Nott'ham Forest,Bournemouth,Home,1,1,1,D,The City Ground,Michael Oliver,29763
+5,1,2024-08-17,Sat,15:00,Bournemouth,Nott'ham Forest,Away,1,1,1,D,The City Ground,Michael Oliver,29763
+6,1,2024-08-17,Sat,15:00,Arsenal,Wolves,Home,2,0,3,W,Emirates Stadium,Jarred Gillett,60261
+6,1,2024-08-17,Sat,15:00,Wolves,Arsenal,Away,0,2,0,L,Emirates Stadium,Jarred Gillett,60261
+7,1,2024-08-17,Sat,17:30,West Ham,Aston Villa,Home,1,2,0,L,London Stadium,Tony Harrington,62463
+7,1,2024-08-17,Sat,17:30,Aston Villa,West Ham,Away,2,1,3,W,London Stadium,Tony Harrington,62463
+8,1,2024-08-18,Sun,14:00,Brentford,Crystal Palace,Home,2,1,3,W,Gtech Community Stadium,Samuel Barrott,16988
+8,1,2024-08-18,Sun,14:00,Crystal Palace,Brentford,Away,1,2,0,L,Gtech Community Stadium,Samuel Barrott,16988
+9,1,2024-08-18,Sun,16:30,Chelsea,Manchester City,Home,0,2,0,L,Stamford Bridge,Anthony Taylor,39818
+9,1,2024-08-18,Sun,16:30,Manchester City,Chelsea,Away,2,0,3,W,Stamford Bridge,Anthony Taylor,39818
+10,1,2024-08-19,Mon,20:00,Leicester City,Tottenham,Home,1,1,1,D,King Power Stadium,Chris Kavanagh,31977
+10,1,2024-08-19,Mon,20:00,Tottenham,Leicester City,Away,1,1,1,D,King Power Stadium,Chris Kavanagh,31977
+11,2,2024-08-24,Sat,12:30,Brighton,Manchester Utd,Home,2,1,3,W,The American Express Stadium,Craig Pawson,31537
+11,2,2024-08-24,Sat,12:30,Manchester Utd,Brighton,Away,1,2,0,L,The American Express Stadium,Craig Pawson,31537
+12,2,2024-08-24,Sat,15:00,Manchester City,Ipswich Town,Home,4,1,3,W,Etihad Stadium,Samuel Allison,53147
+12,2,2024-08-24,Sat,15:00,Ipswich Town,Manchester City,Away,1,4,0,L,Etihad Stadium,Samuel Allison,53147
+13,2,2024-08-24,Sat,15:00,Southampton,Nott'ham Forest,Home,0,1,0,L,St Mary's Stadium,Samuel Barrott,31150
+13,2,2024-08-24,Sat,15:00,Nott'ham Forest,Southampton,Away,1,0,3,W,St Mary's Stadium,Samuel Barrott,31150
+14,2,2024-08-24,Sat,15:00,Tottenham,Everton,Home,4,0,3,W,Tottenham Hotspur Stadium,Anthony Taylor,61357
+14,2,2024-08-24,Sat,15:00,Everton,Tottenham,Away,0,4,0,L,Tottenham Hotspur Stadium,Anthony Taylor,61357
+15,2,2024-08-24,Sat,15:00,Fulham,Leicester City,Home,2,1,3,W,Craven Cottage,Darren Bond,25401
+15,2,2024-08-24,Sat,15:00,Leicester City,Fulham,Away,1,2,0,L,Craven Cottage,Darren Bond,25401
+16,2,2024-08-24,Sat,15:00,Crystal Palace,West Ham,Home,0,2,0,L,Selhurst Park,Robert Jones,25099
+16,2,2024-08-24,Sat,15:00,West Ham,Crystal Palace,Away,2,0,3,W,Selhurst Park,Robert Jones,25099
+17,2,2024-08-24,Sat,17:30,Aston Villa,Arsenal,Home,0,2,0,L,Villa Park,Michael Oliver,41587
+17,2,2024-08-24,Sat,17:30,Arsenal,Aston Villa,Away,2,0,3,W,Villa Park,Michael Oliver,41587
+18,2,2024-08-25,Sun,14:00,Wolves,Chelsea,Home,2,6,0,L,Molineux Stadium,Darren England,31235
+18,2,2024-08-25,Sun,14:00,Chelsea,Wolves,Away,6,2,3,W,Molineux Stadium,Darren England,31235
+19,2,2024-08-25,Sun,14:00,Bournemouth,Newcastle Utd,Home,1,1,1,D,Vitality Stadium,David Coote,11161
+19,2,2024-08-25,Sun,14:00,Newcastle Utd,Bournemouth,Away,1,1,1,D,Vitality Stadium,David Coote,11161
+20,2,2024-08-25,Sun,16:30,Liverpool,Brentford,Home,2,0,3,W,Anfield,Stuart Attwell,60017
+20,2,2024-08-25,Sun,16:30,Brentford,Liverpool,Away,0,2,0,L,Anfield,Stuart Attwell,60017
+21,3,2024-08-31,Sat,12:30,Arsenal,Brighton,Home,1,1,1,D,Emirates Stadium,Chris Kavanagh,60326
+21,3,2024-08-31,Sat,12:30,Brighton,Arsenal,Away,1,1,1,D,Emirates Stadium,Chris Kavanagh,60326
+22,3,2024-08-31,Sat,15:00,Ipswich Town,Fulham,Home,1,1,1,D,Portman Road Stadium,Lewis Smith,29517
+22,3,2024-08-31,Sat,15:00,Fulham,Ipswich Town,Away,1,1,1,D,Portman Road Stadium,Lewis Smith,29517
+23,3,2024-08-31,Sat,15:00,Nott'ham Forest,Wolves,Home,1,1,1,D,The City Ground,Simon Hooper,29918
+23,3,2024-08-31,Sat,15:00,Wolves,Nott'ham Forest,Away,1,1,1,D,The City Ground,Simon Hooper,29918
+24,3,2024-08-31,Sat,15:00,Brentford,Southampton,Home,3,1,3,W,Gtech Community Stadium,Joshua Smith,16955
+24,3,2024-08-31,Sat,15:00,Southampton,Brentford,Away,1,3,0,L,Gtech Community Stadium,Joshua Smith,16955
+25,3,2024-08-31,Sat,15:00,Leicester City,Aston Villa,Home,1,2,0,L,King Power Stadium,David Coote,31725
+25,3,2024-08-31,Sat,15:00,Aston Villa,Leicester City,Away,2,1,3,W,King Power Stadium,David Coote,31725
+26,3,2024-08-31,Sat,15:00,Everton,Bournemouth,Home,2,3,0,L,Goodison Park,Stuart Attwell,38805
+26,3,2024-08-31,Sat,15:00,Bournemouth,Everton,Away,3,2,3,W,Goodison Park,Stuart Attwell,38805
+27,3,2024-08-31,Sat,17:30,West Ham,Manchester City,Home,1,3,0,L,London Stadium,Michael Oliver,62469
+27,3,2024-08-31,Sat,17:30,Manchester City,West Ham,Away,3,1,3,W,London Stadium,Michael Oliver,62469
+28,3,2024-09-01,Sun,13:30,Newcastle Utd,Tottenham,Home,2,1,3,W,St James' Park,Robert Jones,52211
+28,3,2024-09-01,Sun,13:30,Tottenham,Newcastle Utd,Away,1,2,0,L,St James' Park,Robert Jones,52211
+29,3,2024-09-01,Sun,13:30,Chelsea,Crystal Palace,Home,1,1,1,D,Stamford Bridge,Jarred Gillett,39298
+29,3,2024-09-01,Sun,13:30,Crystal Palace,Chelsea,Away,1,1,1,D,Stamford Bridge,Jarred Gillett,39298
+30,3,2024-09-01,Sun,16:00,Manchester Utd,Liverpool,Home,0,3,0,L,Old Trafford,Anthony Taylor,73738
+30,3,2024-09-01,Sun,16:00,Liverpool,Manchester Utd,Away,3,0,3,W,Old Trafford,Anthony Taylor,73738
+31,4,2024-09-14,Sat,12:30,Southampton,Manchester Utd,Home,0,3,0,L,St Mary's Stadium,Stuart Attwell,31144
+31,4,2024-09-14,Sat,12:30,Manchester Utd,Southampton,Away,3,0,3,W,St Mary's Stadium,Stuart Attwell,31144
+32,4,2024-09-14,Sat,15:00,Manchester City,Brentford,Home,2,1,3,W,Etihad Stadium,Darren Bond,52148
+32,4,2024-09-14,Sat,15:00,Brentford,Manchester City,Away,1,2,0,L,Etihad Stadium,Darren Bond,52148
+33,4,2024-09-14,Sat,15:00,Liverpool,Nott'ham Forest,Home,0,1,0,L,Anfield,Michael Oliver,60344
+33,4,2024-09-14,Sat,15:00,Nott'ham Forest,Liverpool,Away,1,0,3,W,Anfield,Michael Oliver,60344
+34,4,2024-09-14,Sat,15:00,Crystal Palace,Leicester City,Home,2,2,1,D,Selhurst Park,Tony Harrington,25147
+34,4,2024-09-14,Sat,15:00,Leicester City,Crystal Palace,Away,2,2,1,D,Selhurst Park,Tony Harrington,25147
+35,4,2024-09-14,Sat,15:00,Fulham,West Ham,Home,1,1,1,D,Craven Cottage,Tim Robinson,26528
+35,4,2024-09-14,Sat,15:00,West Ham,Fulham,Away,1,1,1,D,Craven Cottage,Tim Robinson,26528
+36,4,2024-09-14,Sat,15:00,Brighton,Ipswich Town,Home,0,0,1,D,The American Express Stadium,Samuel Barrott,41573
+36,4,2024-09-14,Sat,15:00,Ipswich Town,Brighton,Away,0,0,1,D,The American Express Stadium,Samuel Barrott,41573
+37,4,2024-09-14,Sat,17:30,Aston Villa,Everton,Home,3,2,3,W,Villa Park,Craig Pawson,41573
+37,4,2024-09-14,Sat,17:30,Everton,Aston Villa,Away,2,3,0,L,Villa Park,Craig Pawson,41573
+38,4,2024-09-14,Sat,20:00,Bournemouth,Chelsea,Home,0,1,0,L,Vitality Stadium,Anthony Taylor,11235
+38,4,2024-09-14,Sat,20:00,Chelsea,Bournemouth,Away,1,0,3,W,Vitality Stadium,Anthony Taylor,11235
+39,4,2024-09-15,Sun,14:00,Tottenham,Arsenal,Home,0,1,0,L,Tottenham Hotspur Stadium,Jarred Gillett,61645
+39,4,2024-09-15,Sun,14:00,Arsenal,Tottenham,Away,1,0,3,W,Tottenham Hotspur Stadium,Jarred Gillett,61645
+40,4,2024-09-15,Sun,16:30,Wolves,Newcastle Utd,Home,1,2,0,L,Molineux Stadium,Chris Kavanagh,30255
+40,4,2024-09-15,Sun,16:30,Newcastle Utd,Wolves,Away,2,1,3,W,Molineux Stadium,Chris Kavanagh,30255
+41,5,2024-09-21,Sat,12:30,West Ham,Chelsea,Home,0,3,0,L,London Stadium,Samuel Barrott,62473
+41,5,2024-09-21,Sat,12:30,Chelsea,West Ham,Away,3,0,3,W,London Stadium,Samuel Barrott,62473
+42,5,2024-09-21,Sat,15:00,Tottenham,Brentford,Home,3,1,3,W,Tottenham Hotspur Stadium,John Brooks,61246
+42,5,2024-09-21,Sat,15:00,Brentford,Tottenham,Away,1,3,0,L,Tottenham Hotspur Stadium,John Brooks,61246
+43,5,2024-09-21,Sat,15:00,Aston Villa,Wolves,Home,3,1,3,W,Villa Park,Tim Robinson,39978
+43,5,2024-09-21,Sat,15:00,Wolves,Aston Villa,Away,1,3,0,L,Villa Park,Tim Robinson,39978
+44,5,2024-09-21,Sat,15:00,Fulham,Newcastle Utd,Home,3,1,3,W,Craven Cottage,Peter Bankes,25700
+44,5,2024-09-21,Sat,15:00,Newcastle Utd,Fulham,Away,1,3,0,L,Craven Cottage,Peter Bankes,25700
+45,5,2024-09-21,Sat,15:00,Southampton,Ipswich Town,Home,1,1,1,D,St Mary's Stadium,Samuel Allison,31117
+45,5,2024-09-21,Sat,15:00,Ipswich Town,Southampton,Away,1,1,1,D,St Mary's Stadium,Samuel Allison,31117
+46,5,2024-09-21,Sat,15:00,Leicester City,Everton,Home,1,1,1,D,King Power Stadium,Darren England,31765
+46,5,2024-09-21,Sat,15:00,Everton,Leicester City,Away,1,1,1,D,King Power Stadium,Darren England,31765
+47,5,2024-09-21,Sat,15:00,Liverpool,Bournemouth,Home,3,0,3,W,Anfield,Tony Harrington,60347
+47,5,2024-09-21,Sat,15:00,Bournemouth,Liverpool,Away,0,3,0,L,Anfield,Tony Harrington,60347
+48,5,2024-09-21,Sat,17:30,Crystal Palace,Manchester Utd,Home,0,0,1,D,Selhurst Park,David Coote,25172
+48,5,2024-09-21,Sat,17:30,Manchester Utd,Crystal Palace,Away,0,0,1,D,Selhurst Park,David Coote,25172
+49,5,2024-09-22,Sun,14:00,Brighton,Nott'ham Forest,Home,2,2,1,D,The American Express Stadium,Robert Jones,31444
+49,5,2024-09-22,Sun,14:00,Nott'ham Forest,Brighton,Away,2,2,1,D,The American Express Stadium,Robert Jones,31444
+50,5,2024-09-22,Sun,16:30,Manchester City,Arsenal,Home,2,2,1,D,Etihad Stadium,Michael Oliver,52846
+50,5,2024-09-22,Sun,16:30,Arsenal,Manchester City,Away,2,2,1,D,Etihad Stadium,Michael Oliver,52846
+51,6,2024-09-28,Sat,12:30,Newcastle Utd,Manchester City,Home,1,1,1,D,St James' Park,Jarred Gillett,52248
+51,6,2024-09-28,Sat,12:30,Manchester City,Newcastle Utd,Away,1,1,1,D,St James' Park,Jarred Gillett,52248
+52,6,2024-09-28,Sat,15:00,Brentford,West Ham,Home,1,1,1,D,Gtech Community Stadium,Simon Hooper,17050
+52,6,2024-09-28,Sat,15:00,West Ham,Brentford,Away,1,1,1,D,Gtech Community Stadium,Simon Hooper,17050
+53,6,2024-09-28,Sat,15:00,Everton,Crystal Palace,Home,2,1,3,W,Goodison Park,Andy Madley,38954
+53,6,2024-09-28,Sat,15:00,Crystal Palace,Everton,Away,1,2,0,L,Goodison Park,Andy Madley,38954
+54,6,2024-09-28,Sat,15:00,Arsenal,Leicester City,Home,4,2,3,W,Emirates Stadium,Samuel Barrott,60323
+54,6,2024-09-28,Sat,15:00,Leicester City,Arsenal,Away,2,4,0,L,Emirates Stadium,Samuel Barrott,60323
+55,6,2024-09-28,Sat,15:00,Chelsea,Brighton,Home,4,2,3,W,Stamford Bridge,Peter Bankes,39495
+55,6,2024-09-28,Sat,15:00,Brighton,Chelsea,Away,2,4,0,L,Stamford Bridge,Peter Bankes,39495
+56,6,2024-09-28,Sat,15:00,Nott'ham Forest,Fulham,Home,0,1,0,L,The City Ground,Joshua Smith,30139
+56,6,2024-09-28,Sat,15:00,Fulham,Nott'ham Forest,Away,1,0,3,W,The City Ground,Joshua Smith,30139
+57,6,2024-09-28,Sat,17:30,Wolves,Liverpool,Home,1,2,0,L,Molineux Stadium,Anthony Taylor,31413
+57,6,2024-09-28,Sat,17:30,Liverpool,Wolves,Away,2,1,3,W,Molineux Stadium,Anthony Taylor,31413
+58,6,2024-09-29,Sun,14:00,Ipswich Town,Aston Villa,Home,2,2,1,D,Portman Road Stadium,Stuart Attwell,29943
+58,6,2024-09-29,Sun,14:00,Aston Villa,Ipswich Town,Away,2,2,1,D,Portman Road Stadium,Stuart Attwell,29943
+59,6,2024-09-29,Sun,16:30,Manchester Utd,Tottenham,Home,0,3,0,L,Old Trafford,Chris Kavanagh,73587
+59,6,2024-09-29,Sun,16:30,Tottenham,Manchester Utd,Away,3,0,3,W,Old Trafford,Chris Kavanagh,73587
+60,6,2024-09-30,Mon,20:00,Bournemouth,Southampton,Home,3,1,3,W,Vitality Stadium,Michael Oliver,11243
+60,6,2024-09-30,Mon,20:00,Southampton,Bournemouth,Away,1,3,0,L,Vitality Stadium,Michael Oliver,11243
+61,7,2024-10-05,Sat,12:30,Crystal Palace,Liverpool,Home,0,1,0,L,Selhurst Park,Simon Hooper,25185
+61,7,2024-10-05,Sat,12:30,Liverpool,Crystal Palace,Away,1,0,3,W,Selhurst Park,Simon Hooper,25185
+62,7,2024-10-05,Sat,15:00,Brentford,Wolves,Home,5,3,3,W,Gtech Community Stadium,Andy Madley,16960
+62,7,2024-10-05,Sat,15:00,Wolves,Brentford,Away,3,5,0,L,Gtech Community Stadium,Andy Madley,16960
+63,7,2024-10-05,Sat,15:00,Leicester City,Bournemouth,Home,1,0,3,W,King Power Stadium,Darren Bond,31706
+63,7,2024-10-05,Sat,15:00,Bournemouth,Leicester City,Away,0,1,0,L,King Power Stadium,Darren Bond,31706
+64,7,2024-10-05,Sat,15:00,Manchester City,Fulham,Home,3,2,3,W,Etihad Stadium,Peter Bankes,53017
+64,7,2024-10-05,Sat,15:00,Fulham,Manchester City,Away,2,3,0,L,Etihad Stadium,Peter Bankes,53017
+65,7,2024-10-05,Sat,15:00,West Ham,Ipswich Town,Home,4,1,3,W,London Stadium,Anthony Taylor,62467
+65,7,2024-10-05,Sat,15:00,Ipswich Town,West Ham,Away,1,4,0,L,London Stadium,Anthony Taylor,62467
+66,7,2024-10-05,Sat,15:00,Arsenal,Southampton,Home,3,1,3,W,Emirates Stadium,Tony Harrington,60307
+66,7,2024-10-05,Sat,15:00,Southampton,Arsenal,Away,1,3,0,L,Emirates Stadium,Tony Harrington,60307
+67,7,2024-10-05,Sat,17:30,Everton,Newcastle Utd,Home,0,0,1,D,Goodison Park,Craig Pawson,39265
+67,7,2024-10-05,Sat,17:30,Newcastle Utd,Everton,Away,0,0,1,D,Goodison Park,Craig Pawson,39265
+68,7,2024-10-06,Sun,14:00,Aston Villa,Manchester Utd,Home,0,0,1,D,Villa Park,Robert Jones,42682
+68,7,2024-10-06,Sun,14:00,Manchester Utd,Aston Villa,Away,0,0,1,D,Villa Park,Robert Jones,42682
+69,7,2024-10-06,Sun,14:00,Chelsea,Nott'ham Forest,Home,1,1,1,D,Stamford Bridge,Chris Kavanagh,39501
+69,7,2024-10-06,Sun,14:00,Nott'ham Forest,Chelsea,Away,1,1,1,D,Stamford Bridge,Chris Kavanagh,39501
+70,7,2024-10-06,Sun,16:30,Brighton,Tottenham,Home,3,2,3,W,The American Express Stadium,David Coote,31487
+70,7,2024-10-06,Sun,16:30,Tottenham,Brighton,Away,2,3,0,L,The American Express Stadium,David Coote,31487
+71,8,2024-10-19,Sat,12:30,Tottenham,West Ham,Home,4,1,3,W,Tottenham Hotspur Stadium,Andy Madley,61381
+71,8,2024-10-19,Sat,12:30,West Ham,Tottenham,Away,1,4,0,L,Tottenham Hotspur Stadium,Andy Madley,61381
+72,8,2024-10-19,Sat,15:00,Fulham,Aston Villa,Home,1,3,0,L,Craven Cottage,Darren England,26743
+72,8,2024-10-19,Sat,15:00,Aston Villa,Fulham,Away,3,1,3,W,Craven Cottage,Darren England,26743
+73,8,2024-10-19,Sat,15:00,Ipswich Town,Everton,Home,0,2,0,L,Portman Road Stadium,Michael Oliver,29862
+73,8,2024-10-19,Sat,15:00,Everton,Ipswich Town,Away,2,0,3,W,Portman Road Stadium,Michael Oliver,29862
+74,8,2024-10-19,Sat,15:00,Southampton,Leicester City,Home,2,3,0,L,St Mary's Stadium,Anthony Taylor,31145
+74,8,2024-10-19,Sat,15:00,Leicester City,Southampton,Away,3,2,3,W,St Mary's Stadium,Anthony Taylor,31145
+75,8,2024-10-19,Sat,15:00,Manchester Utd,Brentford,Home,2,1,3,W,Old Trafford,Samuel Barrott,73738
+75,8,2024-10-19,Sat,15:00,Brentford,Manchester Utd,Away,1,2,0,L,Old Trafford,Samuel Barrott,73738
+76,8,2024-10-19,Sat,15:00,Newcastle Utd,Brighton,Home,0,1,0,L,St James' Park,Peter Bankes,52220
+76,8,2024-10-19,Sat,15:00,Brighton,Newcastle Utd,Away,1,0,3,W,St James' Park,Peter Bankes,52220
+77,8,2024-10-19,Sat,17:30,Bournemouth,Arsenal,Home,2,0,3,W,Vitality Stadium,Robert Jones,11235
+77,8,2024-10-19,Sat,17:30,Arsenal,Bournemouth,Away,0,2,0,L,Vitality Stadium,Robert Jones,11235
+78,8,2024-10-20,Sun,14:00,Wolves,Manchester City,Home,1,2,0,L,Molineux Stadium,Chris Kavanagh,31319
+78,8,2024-10-20,Sun,14:00,Manchester City,Wolves,Away,2,1,3,W,Molineux Stadium,Chris Kavanagh,31319
+79,8,2024-10-20,Sun,16:30,Liverpool,Chelsea,Home,2,1,3,W,Anfield,John Brooks,60277
+79,8,2024-10-20,Sun,16:30,Chelsea,Liverpool,Away,1,2,0,L,Anfield,John Brooks,60277
+80,8,2024-10-21,Mon,20:00,Nott'ham Forest,Crystal Palace,Home,1,0,3,W,The City Ground,Tim Robinson,29443
+80,8,2024-10-21,Mon,20:00,Crystal Palace,Nott'ham Forest,Away,0,1,0,L,The City Ground,Tim Robinson,29443
+81,9,2024-10-25,Fri,20:00,Leicester City,Nott'ham Forest,Home,1,3,0,L,King Power Stadium,Craig Pawson,31879
+81,9,2024-10-25,Fri,20:00,Nott'ham Forest,Leicester City,Away,3,1,3,W,King Power Stadium,Craig Pawson,31879
+82,9,2024-10-26,Sat,15:00,Brighton,Wolves,Home,2,2,1,D,The American Express Stadium,Michael Oliver,31840
+82,9,2024-10-26,Sat,15:00,Wolves,Brighton,Away,2,2,1,D,The American Express Stadium,Michael Oliver,31840
+83,9,2024-10-26,Sat,15:00,Manchester City,Southampton,Home,1,0,3,W,Etihad Stadium,Tony Harrington,52844
+83,9,2024-10-26,Sat,15:00,Southampton,Manchester City,Away,0,1,0,L,Etihad Stadium,Tony Harrington,52844
+84,9,2024-10-26,Sat,15:00,Brentford,Ipswich Town,Home,4,3,3,W,Gtech Community Stadium,Lewis Smith,17109
+84,9,2024-10-26,Sat,15:00,Ipswich Town,Brentford,Away,3,4,0,L,Gtech Community Stadium,Lewis Smith,17109
+85,9,2024-10-26,Sat,15:00,Aston Villa,Bournemouth,Home,1,1,1,D,Villa Park,Chris Kavanagh,42165
+85,9,2024-10-26,Sat,15:00,Bournemouth,Aston Villa,Away,1,1,1,D,Villa Park,Chris Kavanagh,42165
+86,9,2024-10-26,Sat,17:30,Everton,Fulham,Home,1,1,1,D,Goodison Park,John Brooks,38742
+86,9,2024-10-26,Sat,17:30,Fulham,Everton,Away,1,1,1,D,Goodison Park,John Brooks,38742
+87,9,2024-10-27,Sun,14:00,West Ham,Manchester Utd,Home,2,1,3,W,London Stadium,David Coote,62474
+87,9,2024-10-27,Sun,14:00,Manchester Utd,West Ham,Away,1,2,0,L,London Stadium,David Coote,62474
+88,9,2024-10-27,Sun,14:00,Chelsea,Newcastle Utd,Home,2,1,3,W,Stamford Bridge,Simon Hooper,39526
+88,9,2024-10-27,Sun,14:00,Newcastle Utd,Chelsea,Away,1,2,0,L,Stamford Bridge,Simon Hooper,39526
+89,9,2024-10-27,Sun,14:00,Crystal Palace,Tottenham,Home,1,0,3,W,Selhurst Park,Darren Bond,25108
+89,9,2024-10-27,Sun,14:00,Tottenham,Crystal Palace,Away,0,1,0,L,Selhurst Park,Darren Bond,25108
+90,9,2024-10-27,Sun,16:30,Arsenal,Liverpool,Home,2,2,1,D,Emirates Stadium,Anthony Taylor,60383
+90,9,2024-10-27,Sun,16:30,Liverpool,Arsenal,Away,2,2,1,D,Emirates Stadium,Anthony Taylor,60383
+91,10,2024-11-02,Sat,12:30,Newcastle Utd,Arsenal,Home,1,0,3,W,St James' Park,John Brooks,52249
+91,10,2024-11-02,Sat,12:30,Arsenal,Newcastle Utd,Away,0,1,0,L,St James' Park,John Brooks,52249
+92,10,2024-11-02,Sat,15:00,Liverpool,Brighton,Home,2,1,3,W,Anfield,Tony Harrington,60331
+92,10,2024-11-02,Sat,15:00,Brighton,Liverpool,Away,1,2,0,L,Anfield,Tony Harrington,60331
+93,10,2024-11-02,Sat,15:00,Southampton,Everton,Home,1,0,3,W,St Mary's Stadium,Andy Madley,31143
+93,10,2024-11-02,Sat,15:00,Everton,Southampton,Away,0,1,0,L,St Mary's Stadium,Andy Madley,31143
+94,10,2024-11-02,Sat,15:00,Nott'ham Forest,West Ham,Home,3,0,3,W,The City Ground,Peter Bankes,30112
+94,10,2024-11-02,Sat,15:00,West Ham,Nott'ham Forest,Away,0,3,0,L,The City Ground,Peter Bankes,30112
+95,10,2024-11-02,Sat,15:00,Ipswich Town,Leicester City,Home,1,1,1,D,Portman Road Stadium,Tim Robinson,29874
+95,10,2024-11-02,Sat,15:00,Leicester City,Ipswich Town,Away,1,1,1,D,Portman Road Stadium,Tim Robinson,29874
+96,10,2024-11-02,Sat,15:00,Bournemouth,Manchester City,Home,2,1,3,W,Vitality Stadium,Michael Oliver,11231
+96,10,2024-11-02,Sat,15:00,Manchester City,Bournemouth,Away,1,2,0,L,Vitality Stadium,Michael Oliver,11231
+97,10,2024-11-02,Sat,17:30,Wolves,Crystal Palace,Home,2,2,1,D,Molineux Stadium,Anthony Taylor,31124
+97,10,2024-11-02,Sat,17:30,Crystal Palace,Wolves,Away,2,2,1,D,Molineux Stadium,Anthony Taylor,31124
+98,10,2024-11-03,Sun,14:00,Tottenham,Aston Villa,Home,4,1,3,W,Tottenham Hotspur Stadium,Craig Pawson,61253
+98,10,2024-11-03,Sun,14:00,Aston Villa,Tottenham,Away,1,4,0,L,Tottenham Hotspur Stadium,Craig Pawson,61253
+99,10,2024-11-03,Sun,16:30,Manchester Utd,Chelsea,Home,1,1,1,D,Old Trafford,Robert Jones,73813
+99,10,2024-11-03,Sun,16:30,Chelsea,Manchester Utd,Away,1,1,1,D,Old Trafford,Robert Jones,73813
+100,10,2024-11-04,Mon,20:00,Fulham,Brentford,Home,2,1,3,W,Craven Cottage,Stuart Attwell,24931
+100,10,2024-11-04,Mon,20:00,Brentford,Fulham,Away,1,2,0,L,Craven Cottage,Stuart Attwell,24931
+101,11,2024-11-09,Sat,15:00,West Ham,Everton,Home,0,0,1,D,London Stadium,Stuart Attwell,62463
+101,11,2024-11-09,Sat,15:00,Everton,West Ham,Away,0,0,1,D,London Stadium,Stuart Attwell,62463
+102,11,2024-11-09,Sat,15:00,Crystal Palace,Fulham,Home,0,2,0,L,Selhurst Park,Michael Salisbury,25142
+102,11,2024-11-09,Sat,15:00,Fulham,Crystal Palace,Away,2,0,3,W,Selhurst Park,Michael Salisbury,25142
+103,11,2024-11-09,Sat,15:00,Wolves,Southampton,Home,2,0,3,W,Molineux Stadium,Thomas Bramall,31403
+103,11,2024-11-09,Sat,15:00,Southampton,Wolves,Away,0,2,0,L,Molineux Stadium,Thomas Bramall,31403
+104,11,2024-11-09,Sat,15:00,Brentford,Bournemouth,Home,3,2,3,W,Gtech Community Stadium,Darren Bond,16587
+104,11,2024-11-09,Sat,15:00,Bournemouth,Brentford,Away,2,3,0,L,Gtech Community Stadium,Darren Bond,16587
+105,11,2024-11-09,Sat,17:30,Brighton,Manchester City,Home,2,1,3,W,The American Express Stadium,Samuel Barrott,31715
+105,11,2024-11-09,Sat,17:30,Manchester City,Brighton,Away,1,2,0,L,The American Express Stadium,Samuel Barrott,31715
+106,11,2024-11-09,Sat,20:00,Liverpool,Aston Villa,Home,2,0,3,W,Anfield,David Coote,60292
+106,11,2024-11-09,Sat,20:00,Aston Villa,Liverpool,Away,0,2,0,L,Anfield,David Coote,60292
+107,11,2024-11-10,Sun,14:00,Tottenham,Ipswich Town,Home,1,2,0,L,Tottenham Hotspur Stadium,Darren England,61505
+107,11,2024-11-10,Sun,14:00,Ipswich Town,Tottenham,Away,2,1,3,W,Tottenham Hotspur Stadium,Darren England,61505
+108,11,2024-11-10,Sun,14:00,Nott'ham Forest,Newcastle Utd,Home,1,3,0,L,The City Ground,Anthony Taylor,30145
+108,11,2024-11-10,Sun,14:00,Newcastle Utd,Nott'ham Forest,Away,3,1,3,W,The City Ground,Anthony Taylor,30145
+109,11,2024-11-10,Sun,14:00,Manchester Utd,Leicester City,Home,3,0,3,W,Old Trafford,Peter Bankes,73829
+109,11,2024-11-10,Sun,14:00,Leicester City,Manchester Utd,Away,0,3,0,L,Old Trafford,Peter Bankes,73829
+110,11,2024-11-10,Sun,16:30,Chelsea,Arsenal,Home,1,1,1,D,Stamford Bridge,Michael Oliver,39780
+110,11,2024-11-10,Sun,16:30,Arsenal,Chelsea,Away,1,1,1,D,Stamford Bridge,Michael Oliver,39780
+111,12,2024-11-23,Sat,12:30,Leicester City,Chelsea,Home,1,2,0,L,King Power Stadium,Andy Madley,31880
+111,12,2024-11-23,Sat,12:30,Chelsea,Leicester City,Away,2,1,3,W,King Power Stadium,Andy Madley,31880
+112,12,2024-11-23,Sat,15:00,Aston Villa,Crystal Palace,Home,2,2,1,D,Villa Park,Tim Robinson,42175
+112,12,2024-11-23,Sat,15:00,Crystal Palace,Aston Villa,Away,2,2,1,D,Villa Park,Tim Robinson,42175
+113,12,2024-11-23,Sat,15:00,Fulham,Wolves,Home,1,4,0,L,Craven Cottage,Robert Jones,26685
+113,12,2024-11-23,Sat,15:00,Wolves,Fulham,Away,4,1,3,W,Craven Cottage,Robert Jones,26685
+114,12,2024-11-23,Sat,15:00,Bournemouth,Brighton,Home,1,2,0,L,Vitality Stadium,Stuart Attwell,11196
+114,12,2024-11-23,Sat,15:00,Brighton,Bournemouth,Away,2,1,3,W,Vitality Stadium,Stuart Attwell,11196
+115,12,2024-11-23,Sat,15:00,Arsenal,Nott'ham Forest,Home,3,0,3,W,Emirates Stadium,Simon Hooper,60298
+115,12,2024-11-23,Sat,15:00,Nott'ham Forest,Arsenal,Away,0,3,0,L,Emirates Stadium,Simon Hooper,60298
+116,12,2024-11-23,Sat,15:00,Everton,Brentford,Home,0,0,1,D,Goodison Park,Chris Kavanagh,38915
+116,12,2024-11-23,Sat,15:00,Brentford,Everton,Away,0,0,1,D,Goodison Park,Chris Kavanagh,38915
+117,12,2024-11-23,Sat,17:30,Manchester City,Tottenham,Home,0,4,0,L,Etihad Stadium,John Brooks,52478
+117,12,2024-11-23,Sat,17:30,Tottenham,Manchester City,Away,4,0,3,W,Etihad Stadium,John Brooks,52478
+118,12,2024-11-24,Sun,14:00,Southampton,Liverpool,Home,2,3,0,L,St Mary's Stadium,Samuel Barrott,31278
+118,12,2024-11-24,Sun,14:00,Liverpool,Southampton,Away,3,2,3,W,St Mary's Stadium,Samuel Barrott,31278
+119,12,2024-11-24,Sun,16:30,Ipswich Town,Manchester Utd,Home,1,1,1,D,Portman Road Stadium,Anthony Taylor,30017
+119,12,2024-11-24,Sun,16:30,Manchester Utd,Ipswich Town,Away,1,1,1,D,Portman Road Stadium,Anthony Taylor,30017
+120,12,2024-11-25,Mon,20:00,Newcastle Utd,West Ham,Home,0,2,0,L,St James' Park,Craig Pawson,52094
+120,12,2024-11-25,Mon,20:00,West Ham,Newcastle Utd,Away,2,0,3,W,St James' Park,Craig Pawson,52094
+121,13,2024-11-29,Fri,20:00,Brighton,Southampton,Home,1,1,1,D,The American Express Stadium,Robert Jones,31542
+121,13,2024-11-29,Fri,20:00,Southampton,Brighton,Away,1,1,1,D,The American Express Stadium,Robert Jones,31542
+122,13,2024-11-30,Sat,15:00,Wolves,Bournemouth,Home,2,4,0,L,Molineux Stadium,Peter Bankes,26685
+122,13,2024-11-30,Sat,15:00,Bournemouth,Wolves,Away,4,2,3,W,Molineux Stadium,Peter Bankes,26685
+123,13,2024-11-30,Sat,15:00,Nott'ham Forest,Ipswich Town,Home,1,0,3,W,The City Ground,Tony Harrington,30237
+123,13,2024-11-30,Sat,15:00,Ipswich Town,Nott'ham Forest,Away,0,1,0,L,The City Ground,Tony Harrington,30237
+124,13,2024-11-30,Sat,15:00,Brentford,Leicester City,Home,4,1,3,W,Gtech Community Stadium,Michael Oliver,17084
+124,13,2024-11-30,Sat,15:00,Leicester City,Brentford,Away,1,4,0,L,Gtech Community Stadium,Michael Oliver,17084
+125,13,2024-11-30,Sat,15:00,Crystal Palace,Newcastle Utd,Home,1,1,1,D,Selhurst Park,Darren England,25101
+125,13,2024-11-30,Sat,15:00,Newcastle Utd,Crystal Palace,Away,1,1,1,D,Selhurst Park,Darren England,25101
+126,13,2024-11-30,Sat,17:30,West Ham,Arsenal,Home,2,5,0,L,London Stadium,Anthony Taylor,62475
+126,13,2024-11-30,Sat,17:30,Arsenal,West Ham,Away,5,2,3,W,London Stadium,Anthony Taylor,62475
+127,13,2024-12-01,Sun,13:30,Manchester Utd,Everton,Home,4,0,3,W,Old Trafford,John Brooks,73817
+127,13,2024-12-01,Sun,13:30,Everton,Manchester Utd,Away,0,4,0,L,Old Trafford,John Brooks,73817
+128,13,2024-12-01,Sun,13:30,Tottenham,Fulham,Home,1,1,1,D,Tottenham Hotspur Stadium,Darren Bond,61141
+128,13,2024-12-01,Sun,13:30,Fulham,Tottenham,Away,1,1,1,D,Tottenham Hotspur Stadium,Darren Bond,61141
+129,13,2024-12-01,Sun,13:30,Chelsea,Aston Villa,Home,3,0,3,W,Stamford Bridge,Stuart Attwell,40853
+129,13,2024-12-01,Sun,13:30,Aston Villa,Chelsea,Away,0,3,0,L,Stamford Bridge,Stuart Attwell,40853
+130,13,2024-12-01,Sun,16:00,Liverpool,Manchester City,Home,2,0,3,W,Anfield,Chris Kavanagh,60248
+130,13,2024-12-01,Sun,16:00,Manchester City,Liverpool,Away,0,2,0,L,Anfield,Chris Kavanagh,60248
+131,14,2024-12-03,Tue,19:30,Ipswich Town,Crystal Palace,Home,0,1,0,L,Portman Road Stadium,Craig Pawson,29533
+131,14,2024-12-03,Tue,19:30,Crystal Palace,Ipswich Town,Away,1,0,3,W,Portman Road Stadium,Craig Pawson,29533
+132,14,2024-12-03,Tue,20:15,Leicester City,West Ham,Home,3,1,3,W,King Power Stadium,Joshua Smith,30947
+132,14,2024-12-03,Tue,20:15,West Ham,Leicester City,Away,1,3,0,L,King Power Stadium,Joshua Smith,30947
+133,14,2024-12-04,Wed,19:30,Newcastle Utd,Liverpool,Home,3,3,1,D,St James' Park,Andy Madley,52237
+133,14,2024-12-04,Wed,19:30,Liverpool,Newcastle Utd,Away,3,3,1,D,St James' Park,Andy Madley,52237
+134,14,2024-12-04,Wed,19:30,Everton,Wolves,Home,4,0,3,W,Goodison Park,Michael Salisbury,38820
+134,14,2024-12-04,Wed,19:30,Wolves,Everton,Away,0,4,0,L,Goodison Park,Michael Salisbury,38820
+135,14,2024-12-04,Wed,19:30,Manchester City,Nott'ham Forest,Home,3,0,3,W,Etihad Stadium,Michael Oliver,51764
+135,14,2024-12-04,Wed,19:30,Nott'ham Forest,Manchester City,Away,0,3,0,L,Etihad Stadium,Michael Oliver,51764
+136,14,2024-12-04,Wed,19:30,Southampton,Chelsea,Home,1,5,0,L,St Mary's Stadium,Tony Harrington,31193
+136,14,2024-12-04,Wed,19:30,Chelsea,Southampton,Away,5,1,3,W,St Mary's Stadium,Tony Harrington,31193
+137,14,2024-12-04,Wed,20:15,Arsenal,Manchester Utd,Home,2,0,3,W,Emirates Stadium,Samuel Barrott,60256
+137,14,2024-12-04,Wed,20:15,Manchester Utd,Arsenal,Away,0,2,0,L,Emirates Stadium,Samuel Barrott,60256
+138,14,2024-12-04,Wed,20:15,Aston Villa,Brentford,Home,3,1,3,W,Villa Park,Lewis Smith,42148
+138,14,2024-12-04,Wed,20:15,Brentford,Aston Villa,Away,1,3,0,L,Villa Park,Lewis Smith,42148
+139,14,2024-12-05,Thu,19:30,Fulham,Brighton,Home,3,1,3,W,Craven Cottage,Peter Bankes,26368
+139,14,2024-12-05,Thu,19:30,Brighton,Fulham,Away,1,3,0,L,Craven Cottage,Peter Bankes,26368
+140,14,2024-12-05,Thu,20:15,Bournemouth,Tottenham,Home,1,0,3,W,Vitality Stadium,Simon Hooper,11234
+140,14,2024-12-05,Thu,20:15,Tottenham,Bournemouth,Away,0,1,0,L,Vitality Stadium,Simon Hooper,11234
+141,15,2024-12-07,Sat,15:00,Aston Villa,Southampton,Home,1,0,3,W,Villa Park,Darren Bond,42453
+141,15,2024-12-07,Sat,15:00,Southampton,Aston Villa,Away,0,1,0,L,Villa Park,Darren Bond,42453
+142,15,2024-12-07,Sat,15:00,Crystal Palace,Manchester City,Home,2,2,1,D,Selhurst Park,Robert Jones,25142
+142,15,2024-12-07,Sat,15:00,Manchester City,Crystal Palace,Away,2,2,1,D,Selhurst Park,Robert Jones,25142
+143,15,2024-12-07,Sat,15:00,Brentford,Newcastle Utd,Home,4,2,3,W,Gtech Community Stadium,Simon Hooper,17078
+143,15,2024-12-07,Sat,15:00,Newcastle Utd,Brentford,Away,2,4,0,L,Gtech Community Stadium,Simon Hooper,17078
+144,15,2024-12-07,Sat,17:30,Manchester Utd,Nott'ham Forest,Home,2,3,0,L,Old Trafford,Darren England,73778
+144,15,2024-12-07,Sat,17:30,Nott'ham Forest,Manchester Utd,Away,3,2,3,W,Old Trafford,Darren England,73778
+145,15,2024-12-08,Sun,14:00,Leicester City,Brighton,Home,2,2,1,D,King Power Stadium,Stuart Attwell,31647
+145,15,2024-12-08,Sun,14:00,Brighton,Leicester City,Away,2,2,1,D,King Power Stadium,Stuart Attwell,31647
+146,15,2024-12-08,Sun,14:00,Ipswich Town,Bournemouth,Home,1,2,0,L,Portman Road Stadium,Michael Salisbury,29180
+146,15,2024-12-08,Sun,14:00,Bournemouth,Ipswich Town,Away,2,1,3,W,Portman Road Stadium,Michael Salisbury,29180
+147,15,2024-12-08,Sun,14:00,Fulham,Arsenal,Home,1,1,1,D,Craven Cottage,Chris Kavanagh,26954
+147,15,2024-12-08,Sun,14:00,Arsenal,Fulham,Away,1,1,1,D,Craven Cottage,Chris Kavanagh,26954
+148,15,2024-12-08,Sun,16:30,Tottenham,Chelsea,Home,3,4,0,L,Tottenham Hotspur Stadium,Anthony Taylor,61184
+148,15,2024-12-08,Sun,16:30,Chelsea,Tottenham,Away,4,3,3,W,Tottenham Hotspur Stadium,Anthony Taylor,61184
+149,15,2024-12-09,Mon,20:00,West Ham,Wolves,Home,2,1,3,W,London Stadium,John Brooks,62474
+149,15,2024-12-09,Mon,20:00,Wolves,West Ham,Away,1,2,0,L,London Stadium,John Brooks,62474
+150,16,2024-12-14,Sat,15:00,Liverpool,Fulham,Home,2,2,1,D,Anfield,Tony Harrington,60333
+150,16,2024-12-14,Sat,15:00,Fulham,Liverpool,Away,2,2,1,D,Anfield,Tony Harrington,60333
+151,16,2024-12-14,Sat,15:00,Wolves,Ipswich Town,Home,1,2,0,L,Molineux Stadium,Simon Hooper,30866
+151,16,2024-12-14,Sat,15:00,Ipswich Town,Wolves,Away,2,1,3,W,Molineux Stadium,Simon Hooper,30866
+152,16,2024-12-14,Sat,15:00,Newcastle Utd,Leicester City,Home,4,0,3,W,St James' Park,Thomas Bramall,52235
+152,16,2024-12-14,Sat,15:00,Leicester City,Newcastle Utd,Away,0,4,0,L,St James' Park,Thomas Bramall,52235
+153,16,2024-12-14,Sat,15:00,Arsenal,Everton,Home,0,0,1,D,Emirates Stadium,Craig Pawson,60176
+153,16,2024-12-14,Sat,15:00,Everton,Arsenal,Away,0,0,1,D,Emirates Stadium,Craig Pawson,60176
+154,16,2024-12-14,Sat,17:30,Nott'ham Forest,Aston Villa,Home,2,1,3,W,The City Ground,Samuel Barrott,30117
+154,16,2024-12-14,Sat,17:30,Aston Villa,Nott'ham Forest,Away,1,2,0,L,The City Ground,Samuel Barrott,30117
+155,16,2024-12-15,Sun,14:00,Brighton,Crystal Palace,Home,1,3,0,L,The American Express Stadium,Michael Oliver,30893
+155,16,2024-12-15,Sun,14:00,Crystal Palace,Brighton,Away,3,1,3,W,The American Express Stadium,Michael Oliver,30893
+156,16,2024-12-15,Sun,16:30,Manchester City,Manchester Utd,Home,1,2,0,L,Etihad Stadium,Anthony Taylor,53184
+156,16,2024-12-15,Sun,16:30,Manchester Utd,Manchester City,Away,2,1,3,W,Etihad Stadium,Anthony Taylor,53184
+157,16,2024-12-15,Sun,19:00,Southampton,Tottenham,Home,0,5,0,L,St Mary's Stadium,Darren England,31090
+157,16,2024-12-15,Sun,19:00,Tottenham,Southampton,Away,5,0,3,W,St Mary's Stadium,Darren England,31090
+158,16,2024-12-15,Sun,19:00,Chelsea,Brentford,Home,2,1,3,W,Stamford Bridge,Peter Bankes,39571
+158,16,2024-12-15,Sun,19:00,Brentford,Chelsea,Away,1,2,0,L,Stamford Bridge,Peter Bankes,39571
+159,16,2024-12-16,Mon,20:00,Bournemouth,West Ham,Home,1,1,1,D,Vitality Stadium,Chris Kavanagh,11204
+159,16,2024-12-16,Mon,20:00,West Ham,Bournemouth,Away,1,1,1,D,Vitality Stadium,Chris Kavanagh,11204
+160,17,2024-12-21,Sat,12:30,Aston Villa,Manchester City,Home,2,1,3,W,Villa Park,Peter Bankes,42345
+160,17,2024-12-21,Sat,12:30,Manchester City,Aston Villa,Away,1,2,0,L,Villa Park,Peter Bankes,42345
+161,17,2024-12-21,Sat,15:00,Ipswich Town,Newcastle Utd,Home,0,4,0,L,Portman Road Stadium,Stuart Attwell,29774
+161,17,2024-12-21,Sat,15:00,Newcastle Utd,Ipswich Town,Away,4,0,3,W,Portman Road Stadium,Stuart Attwell,29774
+162,17,2024-12-21,Sat,15:00,Brentford,Nott'ham Forest,Home,0,2,0,L,Gtech Community Stadium,Michael Oliver,17115
+162,17,2024-12-21,Sat,15:00,Nott'ham Forest,Brentford,Away,2,0,3,W,Gtech Community Stadium,Michael Oliver,17115
+163,17,2024-12-21,Sat,15:00,West Ham,Brighton,Home,1,1,1,D,London Stadium,Robert Jones,62460
+163,17,2024-12-21,Sat,15:00,Brighton,West Ham,Away,1,1,1,D,London Stadium,Robert Jones,62460
+164,17,2024-12-21,Sat,17:30,Crystal Palace,Arsenal,Home,1,5,0,L,Selhurst Park,Simon Hooper,25167
+164,17,2024-12-21,Sat,17:30,Arsenal,Crystal Palace,Away,5,1,3,W,Selhurst Park,Simon Hooper,25167
+165,17,2024-12-22,Sun,14:00,Manchester Utd,Bournemouth,Home,0,3,0,L,Old Trafford,Craig Pawson,73720
+165,17,2024-12-22,Sun,14:00,Bournemouth,Manchester Utd,Away,3,0,3,W,Old Trafford,Craig Pawson,73720
+166,17,2024-12-22,Sun,14:00,Leicester City,Wolves,Home,0,3,0,L,King Power Stadium,Anthony Taylor,31818
+166,17,2024-12-22,Sun,14:00,Wolves,Leicester City,Away,3,0,3,W,King Power Stadium,Anthony Taylor,31818
+167,17,2024-12-22,Sun,14:00,Everton,Chelsea,Home,0,0,1,D,Goodison Park,Chris Kavanagh,39358
+167,17,2024-12-22,Sun,14:00,Chelsea,Everton,Away,0,0,1,D,Goodison Park,Chris Kavanagh,39358
+168,17,2024-12-22,Sun,14:00,Fulham,Southampton,Home,0,0,1,D,Craven Cottage,Tim Robinson,26819
+168,17,2024-12-22,Sun,14:00,Southampton,Fulham,Away,0,0,1,D,Craven Cottage,Tim Robinson,26819
+169,17,2024-12-22,Sun,16:30,Tottenham,Liverpool,Home,3,6,0,L,Tottenham Hotspur Stadium,Samuel Barrott,61439
+169,17,2024-12-22,Sun,16:30,Liverpool,Tottenham,Away,6,3,3,W,Tottenham Hotspur Stadium,Samuel Barrott,61439
+170,18,2024-12-26,Thu,12:30,Manchester City,Everton,Home,1,1,1,D,Etihad Stadium,Simon Hooper,55527
+170,18,2024-12-26,Thu,12:30,Everton,Manchester City,Away,1,1,1,D,Etihad Stadium,Simon Hooper,55527
+171,18,2024-12-26,Thu,15:00,Southampton,West Ham,Home,0,1,0,L,St Mary's Stadium,Lewis Smith,31059
+171,18,2024-12-26,Thu,15:00,West Ham,Southampton,Away,1,0,3,W,St Mary's Stadium,Lewis Smith,31059
+172,18,2024-12-26,Thu,15:00,Newcastle Utd,Aston Villa,Home,3,0,3,W,St James' Park,Anthony Taylor,52168
+172,18,2024-12-26,Thu,15:00,Aston Villa,Newcastle Utd,Away,0,3,0,L,St James' Park,Anthony Taylor,52168
+173,18,2024-12-26,Thu,15:00,Nott'ham Forest,Tottenham,Home,1,0,3,W,The City Ground,Craig Pawson,30200
+173,18,2024-12-26,Thu,15:00,Tottenham,Nott'ham Forest,Away,0,1,0,L,The City Ground,Craig Pawson,30200
+174,18,2024-12-26,Thu,15:00,Bournemouth,Crystal Palace,Home,0,0,1,D,Vitality Stadium,Thomas Bramall,11129
+174,18,2024-12-26,Thu,15:00,Crystal Palace,Bournemouth,Away,0,0,1,D,Vitality Stadium,Thomas Bramall,11129
+175,18,2024-12-26,Thu,15:00,Chelsea,Fulham,Home,1,2,0,L,Stamford Bridge,Samuel Barrott,39687
+175,18,2024-12-26,Thu,15:00,Fulham,Chelsea,Away,2,1,3,W,Stamford Bridge,Samuel Barrott,39687
+176,18,2024-12-26,Thu,17:30,Wolves,Manchester Utd,Home,2,0,3,W,Molineux Stadium,Tony Harrington,31407
+176,18,2024-12-26,Thu,17:30,Manchester Utd,Wolves,Away,0,2,0,L,Molineux Stadium,Tony Harrington,31407
+177,18,2024-12-26,Thu,20:00,Liverpool,Leicester City,Home,3,1,3,W,Anfield,Darren Bond,60300
+177,18,2024-12-26,Thu,20:00,Leicester City,Liverpool,Away,1,3,0,L,Anfield,Darren Bond,60300
+178,18,2024-12-27,Fri,19:30,Brighton,Brentford,Home,0,0,1,D,The American Express Stadium,Andy Madley,31548
+178,18,2024-12-27,Fri,19:30,Brentford,Brighton,Away,0,0,1,D,The American Express Stadium,Andy Madley,31548
+179,18,2024-12-27,Fri,20:15,Arsenal,Ipswich Town,Home,1,0,3,W,Emirates Stadium,Darren England,60271
+179,18,2024-12-27,Fri,20:15,Ipswich Town,Arsenal,Away,0,1,0,L,Emirates Stadium,Darren England,60271
+180,19,2024-12-29,Sun,14:30,Leicester City,Manchester City,Home,0,2,0,L,King Power Stadium,Michael Oliver,32057
+180,19,2024-12-29,Sun,14:30,Manchester City,Leicester City,Away,2,0,3,W,King Power Stadium,Michael Oliver,32057
+181,19,2024-12-29,Sun,15:00,Everton,Nott'ham Forest,Home,0,2,0,L,Goodison Park,Tony Harrington,25414
+181,19,2024-12-29,Sun,15:00,Nott'ham Forest,Everton,Away,2,0,3,W,Goodison Park,Tony Harrington,25414
+182,19,2024-12-29,Sun,15:00,Tottenham,Wolves,Home,2,2,1,D,Tottenham Hotspur Stadium,Chris Kavanagh,61284
+182,19,2024-12-29,Sun,15:00,Wolves,Tottenham,Away,2,2,1,D,Tottenham Hotspur Stadium,Chris Kavanagh,61284
+183,19,2024-12-29,Sun,15:00,Fulham,Bournemouth,Home,2,2,1,D,Craven Cottage,Robert Jones,27301
+183,19,2024-12-29,Sun,15:00,Bournemouth,Fulham,Away,2,2,1,D,Craven Cottage,Robert Jones,27301
+184,19,2024-12-29,Sun,15:00,Crystal Palace,Southampton,Home,2,1,3,W,Selhurst Park,Michael Salisbury,25130
+184,19,2024-12-29,Sun,15:00,Southampton,Crystal Palace,Away,1,2,0,L,Selhurst Park,Michael Salisbury,25130
+185,19,2024-12-29,Sun,17:15,West Ham,Liverpool,Home,0,5,0,L,London Stadium,Anthony Taylor,62476
+185,19,2024-12-29,Sun,17:15,Liverpool,West Ham,Away,5,0,3,W,London Stadium,Anthony Taylor,62476
+186,19,2024-12-30,Mon,19:45,Aston Villa,Brighton,Home,2,2,1,D,Villa Park,Craig Pawson,41414
+186,19,2024-12-30,Mon,19:45,Brighton,Aston Villa,Away,2,2,1,D,Villa Park,Craig Pawson,41414
+187,19,2024-12-30,Mon,19:45,Ipswich Town,Chelsea,Home,2,0,3,W,Portman Road Stadium,John Brooks,29968
+187,19,2024-12-30,Mon,19:45,Chelsea,Ipswich Town,Away,0,2,0,L,Portman Road Stadium,John Brooks,29968
+188,19,2024-12-30,Mon,20:00,Manchester Utd,Newcastle Utd,Home,0,2,0,L,Old Trafford,Simon Hooper,73809
+188,19,2024-12-30,Mon,20:00,Newcastle Utd,Manchester Utd,Away,2,0,3,W,Old Trafford,Simon Hooper,73809
+189,19,2025-01-01,Wed,17:30,Brentford,Arsenal,Home,1,3,0,L,Gtech Community Stadium,Peter Bankes,47190
+189,19,2025-01-01,Wed,17:30,Arsenal,Brentford,Away,3,1,3,W,Gtech Community Stadium,Peter Bankes,47190
+190,20,2025-01-04,Sat,12:30,Tottenham,Newcastle Utd,Home,1,2,0,L,Tottenham Hotspur Stadium,Andy Madley,61293
+190,20,2025-01-04,Sat,12:30,Newcastle Utd,Tottenham,Away,2,1,3,W,Tottenham Hotspur Stadium,Andy Madley,61293
+191,20,2025-01-04,Sat,15:00,Aston Villa,Leicester City,Home,2,1,3,W,Villa Park,Jarred Gillett,42386
+191,20,2025-01-04,Sat,15:00,Leicester City,Aston Villa,Away,1,2,0,L,Villa Park,Jarred Gillett,42386
+192,20,2025-01-04,Sat,15:00,Bournemouth,Everton,Home,1,0,3,W,Vitality Stadium,John Brooks,11223
+192,20,2025-01-04,Sat,15:00,Everton,Bournemouth,Away,0,1,0,L,Vitality Stadium,John Brooks,11223
+193,20,2025-01-04,Sat,15:00,Crystal Palace,Chelsea,Home,1,1,1,D,Selhurst Park,Tim Robinson,25179
+193,20,2025-01-04,Sat,15:00,Chelsea,Crystal Palace,Away,1,1,1,D,Selhurst Park,Tim Robinson,25179
+194,20,2025-01-04,Sat,15:00,Southampton,Brentford,Home,0,5,0,L,St Mary's Stadium,Stuart Attwell,31001
+194,20,2025-01-04,Sat,15:00,Brentford,Southampton,Away,5,0,3,W,St Mary's Stadium,Stuart Attwell,31001
+195,20,2025-01-04,Sat,15:00,Manchester City,West Ham,Home,4,1,3,W,Etihad Stadium,Michael Salisbury,52737
+195,20,2025-01-04,Sat,15:00,West Ham,Manchester City,Away,1,4,0,L,Etihad Stadium,Michael Salisbury,52737
+196,20,2025-01-04,Sat,17:30,Brighton,Arsenal,Home,1,1,1,D,The American Express Stadium,Anthony Taylor,31714
+196,20,2025-01-04,Sat,17:30,Arsenal,Brighton,Away,1,1,1,D,The American Express Stadium,Anthony Taylor,31714
+197,20,2025-01-05,Sun,14:00,Fulham,Ipswich Town,Home,2,2,1,D,Craven Cottage,Darren Bond,27042
+197,20,2025-01-05,Sun,14:00,Ipswich Town,Fulham,Away,2,2,1,D,Craven Cottage,Darren Bond,27042
+198,20,2025-01-05,Sun,16:30,Liverpool,Manchester Utd,Home,2,2,1,D,Anfield,Michael Oliver,60275
+198,20,2025-01-05,Sun,16:30,Manchester Utd,Liverpool,Away,2,2,1,D,Anfield,Michael Oliver,60275
+199,20,2025-01-06,Mon,20:00,Wolves,Nott'ham Forest,Home,0,3,0,L,Molineux Stadium,Peter Bankes,29940
+199,20,2025-01-06,Mon,20:00,Nott'ham Forest,Wolves,Away,3,0,3,W,Molineux Stadium,Peter Bankes,29940
+200,21,2025-01-14,Tue,19:30,West Ham,Fulham,Home,3,2,3,W,London Stadium,Craig Pawson,62456
+200,21,2025-01-14,Tue,19:30,Fulham,West Ham,Away,2,3,0,L,London Stadium,Craig Pawson,62456
+201,21,2025-01-14,Tue,19:30,Chelsea,Bournemouth,Home,2,2,1,D,Stamford Bridge,Robert Jones,39092
+201,21,2025-01-14,Tue,19:30,Bournemouth,Chelsea,Away,2,2,1,D,Stamford Bridge,Robert Jones,39092
+202,21,2025-01-14,Tue,19:30,Brentford,Manchester City,Home,2,2,1,D,Gtech Community Stadium,Anthony Taylor,17048
+202,21,2025-01-14,Tue,19:30,Manchester City,Brentford,Away,2,2,1,D,Gtech Community Stadium,Anthony Taylor,17048
+203,21,2025-01-14,Tue,20:00,Nott'ham Forest,Liverpool,Home,1,1,1,D,The City Ground,Chris Kavanagh,30249
+203,21,2025-01-14,Tue,20:00,Liverpool,Nott'ham Forest,Away,1,1,1,D,The City Ground,Chris Kavanagh,30249
+204,21,2025-01-15,Wed,19:30,Leicester City,Crystal Palace,Home,0,2,0,L,King Power Stadium,Andy Madley,29766
+204,21,2025-01-15,Wed,19:30,Crystal Palace,Leicester City,Away,2,0,3,W,King Power Stadium,Andy Madley,29766
+205,21,2025-01-15,Wed,19:30,Everton,Aston Villa,Home,0,1,0,L,Goodison Park,Samuel Barrott,39085
+205,21,2025-01-15,Wed,19:30,Aston Villa,Everton,Away,1,0,3,W,Goodison Park,Samuel Barrott,39085
+206,21,2025-01-15,Wed,19:30,Newcastle Utd,Wolves,Home,3,0,3,W,St James' Park,Darren England,51975
+206,21,2025-01-15,Wed,19:30,Wolves,Newcastle Utd,Away,0,3,0,L,St James' Park,Darren England,51975
+207,21,2025-01-15,Wed,20:00,Arsenal,Tottenham,Home,2,1,3,W,Emirates Stadium,Simon Hooper,60287
+207,21,2025-01-15,Wed,20:00,Tottenham,Arsenal,Away,1,2,0,L,Emirates Stadium,Simon Hooper,60287
+208,21,2025-01-16,Thu,19:30,Ipswich Town,Brighton,Home,0,2,0,L,Portman Road Stadium,Tony Harrington,29403
+208,21,2025-01-16,Thu,19:30,Brighton,Ipswich Town,Away,2,0,3,W,Portman Road Stadium,Tony Harrington,29403
+209,21,2025-01-16,Thu,20:00,Manchester Utd,Southampton,Home,3,1,3,W,Old Trafford,John Brooks,73722
+209,21,2025-01-16,Thu,20:00,Southampton,Manchester Utd,Away,1,3,0,L,Old Trafford,John Brooks,73722
+210,22,2025-01-18,Sat,12:30,Newcastle Utd,Bournemouth,Home,1,4,0,L,St James' Park,Stuart Attwell,52227
+210,22,2025-01-18,Sat,12:30,Bournemouth,Newcastle Utd,Away,4,1,3,W,St James' Park,Stuart Attwell,52227
+211,22,2025-01-18,Sat,15:00,Leicester City,Fulham,Home,0,2,0,L,King Power Stadium,Michael Salisbury,31500
+211,22,2025-01-18,Sat,15:00,Fulham,Leicester City,Away,2,0,3,W,King Power Stadium,Michael Salisbury,31500
+212,22,2025-01-18,Sat,15:00,West Ham,Crystal Palace,Home,0,2,0,L,London Stadium,Thomas Bramall,62469
+212,22,2025-01-18,Sat,15:00,Crystal Palace,West Ham,Away,2,0,3,W,London Stadium,Thomas Bramall,62469
+213,22,2025-01-18,Sat,15:00,Brentford,Liverpool,Home,0,2,0,L,Gtech Community Stadium,Andy Madley,17215
+213,22,2025-01-18,Sat,15:00,Liverpool,Brentford,Away,2,0,3,W,Gtech Community Stadium,Andy Madley,17215
+214,22,2025-01-18,Sat,17:30,Arsenal,Aston Villa,Home,2,2,1,D,Emirates Stadium,Chris Kavanagh,60067
+214,22,2025-01-18,Sat,17:30,Aston Villa,Arsenal,Away,2,2,1,D,Emirates Stadium,Chris Kavanagh,60067
+215,22,2025-01-19,Sun,14:00,Everton,Tottenham,Home,3,2,3,W,Goodison Park,Darren England,39326
+215,22,2025-01-19,Sun,14:00,Tottenham,Everton,Away,2,3,0,L,Goodison Park,Darren England,39326
+216,22,2025-01-19,Sun,14:00,Manchester Utd,Brighton,Home,1,3,0,L,Old Trafford,Peter Bankes,73758
+216,22,2025-01-19,Sun,14:00,Brighton,Manchester Utd,Away,3,1,3,W,Old Trafford,Peter Bankes,73758
+217,22,2025-01-19,Sun,14:00,Nott'ham Forest,Southampton,Home,3,2,3,W,The City Ground,Anthony Taylor,30180
+217,22,2025-01-19,Sun,14:00,Southampton,Nott'ham Forest,Away,2,3,0,L,The City Ground,Anthony Taylor,30180
+218,22,2025-01-19,Sun,16:30,Ipswich Town,Manchester City,Home,0,6,0,L,Portman Road Stadium,Samuel Barrott,29841
+218,22,2025-01-19,Sun,16:30,Manchester City,Ipswich Town,Away,6,0,3,W,Portman Road Stadium,Samuel Barrott,29841
+219,22,2025-01-20,Mon,20:00,Chelsea,Wolves,Home,3,1,3,W,Stamford Bridge,Simon Hooper,39221
+219,22,2025-01-20,Mon,20:00,Wolves,Chelsea,Away,1,3,0,L,Stamford Bridge,Simon Hooper,39221
+220,23,2025-01-25,Sat,15:00,Southampton,Newcastle Utd,Home,1,3,0,L,St Mary's Stadium,Samuel Barrott,31141
+220,23,2025-01-25,Sat,15:00,Newcastle Utd,Southampton,Away,3,1,3,W,St Mary's Stadium,Samuel Barrott,31141
+221,23,2025-01-25,Sat,15:00,Brighton,Everton,Home,0,1,0,L,The American Express Stadium,Tim Robinson,31087
+221,23,2025-01-25,Sat,15:00,Everton,Brighton,Away,1,0,3,W,The American Express Stadium,Tim Robinson,31087
+222,23,2025-01-25,Sat,15:00,Liverpool,Ipswich Town,Home,4,1,3,W,Anfield,Michael Salisbury,60420
+222,23,2025-01-25,Sat,15:00,Ipswich Town,Liverpool,Away,1,4,0,L,Anfield,Michael Salisbury,60420
+223,23,2025-01-25,Sat,15:00,Bournemouth,Nott'ham Forest,Home,5,0,3,W,Vitality Stadium,Craig Pawson,11228
+223,23,2025-01-25,Sat,15:00,Nott'ham Forest,Bournemouth,Away,0,5,0,L,Vitality Stadium,Craig Pawson,11228
+224,23,2025-01-25,Sat,15:00,Wolves,Arsenal,Home,0,1,0,L,Molineux Stadium,Michael Oliver,31503
+224,23,2025-01-25,Sat,15:00,Arsenal,Wolves,Away,1,0,3,W,Molineux Stadium,Michael Oliver,31503
+225,23,2025-01-25,Sat,17:30,Manchester City,Chelsea,Home,3,1,3,W,Etihad Stadium,John Brooks,52687
+225,23,2025-01-25,Sat,17:30,Chelsea,Manchester City,Away,1,3,0,L,Etihad Stadium,John Brooks,52687
+226,23,2025-01-26,Sun,14:00,Crystal Palace,Brentford,Home,1,2,0,L,Selhurst Park,Tony Harrington,25066
+226,23,2025-01-26,Sun,14:00,Brentford,Crystal Palace,Away,2,1,3,W,Selhurst Park,Tony Harrington,25066
+227,23,2025-01-26,Sun,14:00,Tottenham,Leicester City,Home,1,2,0,L,Tottenham Hotspur Stadium,Robert Jones,61295
+227,23,2025-01-26,Sun,14:00,Leicester City,Tottenham,Away,2,1,3,W,Tottenham Hotspur Stadium,Robert Jones,61295
+228,23,2025-01-26,Sun,16:30,Aston Villa,West Ham,Home,1,1,1,D,Villa Park,Peter Bankes,41628
+228,23,2025-01-26,Sun,16:30,West Ham,Aston Villa,Away,1,1,1,D,Villa Park,Peter Bankes,41628
+229,23,2025-01-26,Sun,19:00,Fulham,Manchester Utd,Home,0,1,0,L,Craven Cottage,Anthony Taylor,27288
+229,23,2025-01-26,Sun,19:00,Manchester Utd,Fulham,Away,1,0,3,W,Craven Cottage,Anthony Taylor,27288
+230,24,2025-02-01,Sat,12:30,Nott'ham Forest,Brighton,Home,7,0,3,W,The City Ground,Simon Hooper,30164
+230,24,2025-02-01,Sat,12:30,Brighton,Nott'ham Forest,Away,0,7,0,L,The City Ground,Simon Hooper,30164
+231,24,2025-02-01,Sat,15:00,Everton,Leicester City,Home,4,0,3,W,Goodison Park,Darren Bond,39376
+231,24,2025-02-01,Sat,15:00,Leicester City,Everton,Away,0,4,0,L,Goodison Park,Darren Bond,39376
+232,24,2025-02-01,Sat,15:00,Newcastle Utd,Fulham,Home,1,2,0,L,St James' Park,Chris Kavanagh,52173
+232,24,2025-02-01,Sat,15:00,Fulham,Newcastle Utd,Away,2,1,3,W,St James' Park,Chris Kavanagh,52173
+233,24,2025-02-01,Sat,15:00,Bournemouth,Liverpool,Home,0,2,0,L,Vitality Stadium,Darren England,11239
+233,24,2025-02-01,Sat,15:00,Liverpool,Bournemouth,Away,2,0,3,W,Vitality Stadium,Darren England,11239
+234,24,2025-02-01,Sat,15:00,Ipswich Town,Southampton,Home,1,2,0,L,Portman Road Stadium,Michael Oliver,29902
+234,24,2025-02-01,Sat,15:00,Southampton,Ipswich Town,Away,2,1,3,W,Portman Road Stadium,Michael Oliver,29902
+235,24,2025-02-01,Sat,17:30,Wolves,Aston Villa,Home,2,0,3,W,Molineux Stadium,Andy Madley,31385
+235,24,2025-02-01,Sat,17:30,Aston Villa,Wolves,Away,0,2,0,L,Molineux Stadium,Andy Madley,31385
+236,24,2025-02-02,Sun,14:00,Manchester Utd,Crystal Palace,Home,0,2,0,L,Old Trafford,John Brooks,73751
+236,24,2025-02-02,Sun,14:00,Crystal Palace,Manchester Utd,Away,2,0,3,W,Old Trafford,John Brooks,73751
+237,24,2025-02-02,Sun,14:00,Brentford,Tottenham,Home,0,2,0,L,Gtech Community Stadium,Jarred Gillett,17154
+237,24,2025-02-02,Sun,14:00,Tottenham,Brentford,Away,2,0,3,W,Gtech Community Stadium,Jarred Gillett,17154
+238,24,2025-02-02,Sun,16:30,Arsenal,Manchester City,Home,5,1,3,W,Emirates Stadium,Peter Bankes,60355
+238,24,2025-02-02,Sun,16:30,Manchester City,Arsenal,Away,1,5,0,L,Emirates Stadium,Peter Bankes,60355
+239,24,2025-02-03,Mon,20:00,Chelsea,West Ham,Home,2,1,3,W,Stamford Bridge,Stuart Attwell,39459
+239,24,2025-02-03,Mon,20:00,West Ham,Chelsea,Away,1,2,0,L,Stamford Bridge,Stuart Attwell,39459
+240,15,2025-02-12,Wed,19:30,Everton,Liverpool,Home,2,2,1,D,Goodison Park,Michael Oliver,39280
+240,15,2025-02-12,Wed,19:30,Liverpool,Everton,Away,2,2,1,D,Goodison Park,Michael Oliver,39280
+241,25,2025-02-14,Fri,20:00,Brighton,Chelsea,Home,3,0,3,W,The American Express Stadium,Chris Kavanagh,31324
+241,25,2025-02-14,Fri,20:00,Chelsea,Brighton,Away,0,3,0,L,The American Express Stadium,Chris Kavanagh,31324
+242,25,2025-02-15,Sat,12:30,Leicester City,Arsenal,Home,0,2,0,L,King Power Stadium,Samuel Barrott,31968
+242,25,2025-02-15,Sat,12:30,Arsenal,Leicester City,Away,2,0,3,W,King Power Stadium,Samuel Barrott,31968
+243,25,2025-02-15,Sat,15:00,Fulham,Nott'ham Forest,Home,2,1,3,W,Craven Cottage,Thomas Bramall,27164
+243,25,2025-02-15,Sat,15:00,Nott'ham Forest,Fulham,Away,1,2,0,L,Craven Cottage,Thomas Bramall,27164
+244,25,2025-02-15,Sat,15:00,Manchester City,Newcastle Utd,Home,4,0,3,W,Etihad Stadium,Andy Madley,52479
+244,25,2025-02-15,Sat,15:00,Newcastle Utd,Manchester City,Away,0,4,0,L,Etihad Stadium,Andy Madley,52479
+245,25,2025-02-15,Sat,15:00,Southampton,Bournemouth,Home,1,3,0,L,St Mary's Stadium,Jarred Gillett,31037
+245,25,2025-02-15,Sat,15:00,Bournemouth,Southampton,Away,3,1,3,W,St Mary's Stadium,Jarred Gillett,31037
+246,25,2025-02-15,Sat,15:00,Aston Villa,Ipswich Town,Home,1,1,1,D,Villa Park,Robert Jones,42510
+246,25,2025-02-15,Sat,15:00,Ipswich Town,Aston Villa,Away,1,1,1,D,Villa Park,Robert Jones,42510
+247,25,2025-02-15,Sat,15:00,West Ham,Brentford,Home,0,1,0,L,London Stadium,Darren England,62415
+247,25,2025-02-15,Sat,15:00,Brentford,West Ham,Away,1,0,3,W,London Stadium,Darren England,62415
+248,25,2025-02-15,Sat,17:30,Crystal Palace,Everton,Home,1,2,0,L,Selhurst Park,Anthony Taylor,25108
+248,25,2025-02-15,Sat,17:30,Everton,Crystal Palace,Away,2,1,3,W,Selhurst Park,Anthony Taylor,25108
+249,25,2025-02-16,Sun,14:00,Liverpool,Wolves,Home,2,1,3,W,Anfield,Simon Hooper,60248
+249,25,2025-02-16,Sun,14:00,Wolves,Liverpool,Away,1,2,0,L,Anfield,Simon Hooper,60248
+250,25,2025-02-16,Sun,16:30,Tottenham,Manchester Utd,Home,1,0,3,W,Tottenham Hotspur Stadium,Peter Bankes,61383
+250,25,2025-02-16,Sun,16:30,Manchester Utd,Tottenham,Away,0,1,0,L,Tottenham Hotspur Stadium,Peter Bankes,61383
+251,29,2025-02-19,Wed,19:30,Aston Villa,Liverpool,Home,2,2,1,D,Villa Park,Craig Pawson,41910
+251,29,2025-02-19,Wed,19:30,Liverpool,Aston Villa,Away,2,2,1,D,Villa Park,Craig Pawson,41910
+252,26,2025-02-21,Fri,20:00,Leicester City,Brentford,Home,0,4,0,L,King Power Stadium,Tony Harrington,31077
+252,26,2025-02-21,Fri,20:00,Brentford,Leicester City,Away,4,0,3,W,King Power Stadium,Tony Harrington,31077
+253,26,2025-02-22,Sat,12:30,Everton,Manchester Utd,Home,2,2,1,D,Goodison Park,Andy Madley,39290
+253,26,2025-02-22,Sat,12:30,Manchester Utd,Everton,Away,2,2,1,D,Goodison Park,Andy Madley,39290
+254,26,2025-02-22,Sat,15:00,Fulham,Crystal Palace,Home,0,2,0,L,Craven Cottage,Robert Jones,26777
+254,26,2025-02-22,Sat,15:00,Crystal Palace,Fulham,Away,2,0,3,W,Craven Cottage,Robert Jones,26777
+255,26,2025-02-22,Sat,15:00,Bournemouth,Wolves,Home,0,1,0,L,Vitality Stadium,Michael Salisbury,11206
+255,26,2025-02-22,Sat,15:00,Wolves,Bournemouth,Away,1,0,3,W,Vitality Stadium,Michael Salisbury,11206
+256,26,2025-02-22,Sat,15:00,Ipswich Town,Tottenham,Home,1,4,0,L,Portman Road Stadium,Tim Robinson,30003
+256,26,2025-02-22,Sat,15:00,Tottenham,Ipswich Town,Away,4,1,3,W,Portman Road Stadium,Tim Robinson,30003
+257,26,2025-02-22,Sat,15:00,Arsenal,West Ham,Home,0,1,0,L,Emirates Stadium,Craig Pawson,60262
+257,26,2025-02-22,Sat,15:00,West Ham,Arsenal,Away,1,0,3,W,Emirates Stadium,Craig Pawson,60262
+258,26,2025-02-22,Sat,15:00,Southampton,Brighton,Home,0,4,0,L,St Mary's Stadium,Darren Bond,30775
+258,26,2025-02-22,Sat,15:00,Brighton,Southampton,Away,4,0,3,W,St Mary's Stadium,Darren Bond,30775
+259,26,2025-02-22,Sat,17:30,Aston Villa,Chelsea,Home,2,1,3,W,Villa Park,Michael Oliver,42423
+259,26,2025-02-22,Sat,17:30,Chelsea,Aston Villa,Away,1,2,0,L,Villa Park,Michael Oliver,42423
+260,26,2025-02-23,Sun,14:00,Newcastle Utd,Nott'ham Forest,Home,4,3,3,W,St James' Park,Jarred Gillett,52223
+260,26,2025-02-23,Sun,14:00,Nott'ham Forest,Newcastle Utd,Away,3,4,0,L,St James' Park,Jarred Gillett,52223
+261,26,2025-02-23,Sun,16:30,Manchester City,Liverpool,Home,0,2,0,L,Etihad Stadium,Anthony Taylor,52803
+261,26,2025-02-23,Sun,16:30,Liverpool,Manchester City,Away,2,0,3,W,Etihad Stadium,Anthony Taylor,52803
+262,27,2025-02-25,Tue,19:30,Brighton,Bournemouth,Home,2,1,3,W,The American Express Stadium,Michael Oliver,31138
+262,27,2025-02-25,Tue,19:30,Bournemouth,Brighton,Away,1,2,0,L,The American Express Stadium,Michael Oliver,31138
+263,27,2025-02-25,Tue,19:30,Crystal Palace,Aston Villa,Home,4,1,3,W,Selhurst Park,Samuel Barrott,24712
+263,27,2025-02-25,Tue,19:30,Aston Villa,Crystal Palace,Away,1,4,0,L,Selhurst Park,Samuel Barrott,24712
+264,27,2025-02-25,Tue,19:30,Wolves,Fulham,Home,1,2,0,L,Molineux Stadium,Peter Bankes,28708
+264,27,2025-02-25,Tue,19:30,Fulham,Wolves,Away,2,1,3,W,Molineux Stadium,Peter Bankes,28708
+265,27,2025-02-25,Tue,20:15,Chelsea,Southampton,Home,4,0,3,W,Stamford Bridge,Thomas Bramall,39485
+265,27,2025-02-25,Tue,20:15,Southampton,Chelsea,Away,0,4,0,L,Stamford Bridge,Thomas Bramall,39485
+266,27,2025-02-26,Wed,19:30,Tottenham,Manchester City,Home,0,1,0,L,Tottenham Hotspur Stadium,Jarred Gillett,60820
+266,27,2025-02-26,Wed,19:30,Manchester City,Tottenham,Away,1,0,3,W,Tottenham Hotspur Stadium,Jarred Gillett,60820
+267,27,2025-02-26,Wed,19:30,Nott'ham Forest,Arsenal,Home,0,0,1,D,The City Ground,Andy Madley,30200
+267,27,2025-02-26,Wed,19:30,Arsenal,Nott'ham Forest,Away,0,0,1,D,The City Ground,Andy Madley,30200
+268,27,2025-02-26,Wed,19:30,Manchester Utd,Ipswich Town,Home,3,2,3,W,Old Trafford,Darren England,73827
+268,27,2025-02-26,Wed,19:30,Ipswich Town,Manchester Utd,Away,2,3,0,L,Old Trafford,Darren England,73827
+269,27,2025-02-26,Wed,19:30,Brentford,Everton,Home,1,1,1,D,Gtech Community Stadium,Simon Hooper,17082
+269,27,2025-02-26,Wed,19:30,Everton,Brentford,Away,1,1,1,D,Gtech Community Stadium,Simon Hooper,17082
+270,27,2025-02-26,Wed,20:15,Liverpool,Newcastle Utd,Home,2,0,3,W,Anfield,Stuart Attwell,60374
+270,27,2025-02-26,Wed,20:15,Newcastle Utd,Liverpool,Away,0,2,0,L,Anfield,Stuart Attwell,60374
+271,27,2025-02-27,Thu,20:00,West Ham,Leicester City,Home,2,0,3,W,London Stadium,Anthony Taylor,62455
+271,27,2025-02-27,Thu,20:00,Leicester City,West Ham,Away,0,2,0,L,London Stadium,Anthony Taylor,62455
+272,28,2025-03-08,Sat,12:30,Nott'ham Forest,Manchester City,Home,1,0,3,W,The City Ground,Chris Kavanagh,30252
+272,28,2025-03-08,Sat,12:30,Manchester City,Nott'ham Forest,Away,0,1,0,L,The City Ground,Chris Kavanagh,30252
+273,28,2025-03-08,Sat,15:00,Liverpool,Southampton,Home,3,1,3,W,Anfield,Lewis Smith,60399
+273,28,2025-03-08,Sat,15:00,Southampton,Liverpool,Away,1,3,0,L,Anfield,Lewis Smith,60399
+274,28,2025-03-08,Sat,15:00,Brighton,Fulham,Home,2,1,3,W,The American Express Stadium,Samuel Barrott,31584
+274,28,2025-03-08,Sat,15:00,Fulham,Brighton,Away,1,2,0,L,The American Express Stadium,Samuel Barrott,31584
+275,28,2025-03-08,Sat,15:00,Crystal Palace,Ipswich Town,Home,1,0,3,W,Selhurst Park,Simon Hooper,25155
+275,28,2025-03-08,Sat,15:00,Ipswich Town,Crystal Palace,Away,0,1,0,L,Selhurst Park,Simon Hooper,25155
+276,28,2025-03-08,Sat,17:30,Brentford,Aston Villa,Home,0,1,0,L,Gtech Community Stadium,Jarred Gillett,17171
+276,28,2025-03-08,Sat,17:30,Aston Villa,Brentford,Away,1,0,3,W,Gtech Community Stadium,Jarred Gillett,17171
+277,28,2025-03-08,Sat,20:00,Wolves,Everton,Home,1,1,1,D,Molineux Stadium,Stuart Attwell,30738
+277,28,2025-03-08,Sat,20:00,Everton,Wolves,Away,1,1,1,D,Molineux Stadium,Stuart Attwell,30738
+278,28,2025-03-09,Sun,14:00,Chelsea,Leicester City,Home,1,0,3,W,Stamford Bridge,Tim Robinson,39750
+278,28,2025-03-09,Sun,14:00,Leicester City,Chelsea,Away,0,1,0,L,Stamford Bridge,Tim Robinson,39750
+279,28,2025-03-09,Sun,14:00,Tottenham,Bournemouth,Home,2,2,1,D,Tottenham Hotspur Stadium,John Brooks,61178
+279,28,2025-03-09,Sun,14:00,Bournemouth,Tottenham,Away,2,2,1,D,Tottenham Hotspur Stadium,John Brooks,61178
+280,28,2025-03-09,Sun,16:30,Manchester Utd,Arsenal,Home,1,1,1,D,Old Trafford,Anthony Taylor,73812
+280,28,2025-03-09,Sun,16:30,Arsenal,Manchester Utd,Away,1,1,1,D,Old Trafford,Anthony Taylor,73812
+281,28,2025-03-10,Mon,20:00,West Ham,Newcastle Utd,Home,0,1,0,L,London Stadium,Michael Salisbury,62463
+281,28,2025-03-10,Mon,20:00,Newcastle Utd,West Ham,Away,1,0,3,W,London Stadium,Michael Salisbury,62463
+282,29,2025-03-15,Sat,15:00,Everton,West Ham,Home,1,1,1,D,Goodison Park,Darren Bond,39343
+282,29,2025-03-15,Sat,15:00,West Ham,Everton,Away,1,1,1,D,Goodison Park,Darren Bond,39343
+283,29,2025-03-15,Sat,15:00,Southampton,Wolves,Home,1,2,0,L,St Mary's Stadium,Robert Jones,30950
+283,29,2025-03-15,Sat,15:00,Wolves,Southampton,Away,2,1,3,W,St Mary's Stadium,Robert Jones,30950
+284,29,2025-03-15,Sat,15:00,Ipswich Town,Nott'ham Forest,Home,2,4,0,L,Portman Road Stadium,Michael Salisbury,29878
+284,29,2025-03-15,Sat,15:00,Nott'ham Forest,Ipswich Town,Away,4,2,3,W,Portman Road Stadium,Michael Salisbury,29878
+285,29,2025-03-15,Sat,15:00,Manchester City,Brighton,Home,2,2,1,D,Etihad Stadium,Simon Hooper,52471
+285,29,2025-03-15,Sat,15:00,Brighton,Manchester City,Away,2,2,1,D,Etihad Stadium,Simon Hooper,52471
+286,29,2025-03-15,Sat,17:30,Bournemouth,Brentford,Home,1,2,0,L,Vitality Stadium,Craig Pawson,11180
+286,29,2025-03-15,Sat,17:30,Brentford,Bournemouth,Away,2,1,3,W,Vitality Stadium,Craig Pawson,11180
+287,29,2025-03-16,Sun,13:30,Arsenal,Chelsea,Home,1,0,3,W,Emirates Stadium,Chris Kavanagh,60311
+287,29,2025-03-16,Sun,13:30,Chelsea,Arsenal,Away,0,1,0,L,Emirates Stadium,Chris Kavanagh,60311
+288,29,2025-03-16,Sun,13:30,Fulham,Tottenham,Home,2,0,3,W,Craven Cottage,Andy Madley,27182
+288,29,2025-03-16,Sun,13:30,Tottenham,Fulham,Away,0,2,0,L,Craven Cottage,Andy Madley,27182
+289,29,2025-03-16,Sun,19:00,Leicester City,Manchester Utd,Home,0,3,0,L,King Power Stadium,Thomas Bramall,31773
+289,29,2025-03-16,Sun,19:00,Manchester Utd,Leicester City,Away,3,0,3,W,King Power Stadium,Thomas Bramall,31773
+290,30,2025-04-01,Tue,19:45,Arsenal,Fulham,Home,2,1,3,W,Emirates Stadium,John Brooks,60256
+290,30,2025-04-01,Tue,19:45,Fulham,Arsenal,Away,1,2,0,L,Emirates Stadium,John Brooks,60256
+291,30,2025-04-01,Tue,19:45,Wolves,West Ham,Home,1,0,3,W,Molineux Stadium,Tony Harrington,29587
+291,30,2025-04-01,Tue,19:45,West Ham,Wolves,Away,0,1,0,L,Molineux Stadium,Tony Harrington,29587
+292,30,2025-04-01,Tue,20:00,Nott'ham Forest,Manchester Utd,Home,1,0,3,W,The City Ground,Jarred Gillett,30249
+292,30,2025-04-01,Tue,20:00,Manchester Utd,Nott'ham Forest,Away,0,1,0,L,The City Ground,Jarred Gillett,30249
+293,30,2025-04-02,Wed,19:45,Newcastle Utd,Brentford,Home,2,1,3,W,St James' Park,Peter Bankes,52021
+293,30,2025-04-02,Wed,19:45,Brentford,Newcastle Utd,Away,1,2,0,L,St James' Park,Peter Bankes,52021
+294,30,2025-04-02,Wed,19:45,Manchester City,Leicester City,Home,2,0,3,W,Etihad Stadium,Darren England,52148
+294,30,2025-04-02,Wed,19:45,Leicester City,Manchester City,Away,0,2,0,L,Etihad Stadium,Darren England,52148
+295,30,2025-04-02,Wed,19:45,Southampton,Crystal Palace,Home,1,1,1,D,St Mary's Stadium,Andy Madley,30158
+295,30,2025-04-02,Wed,19:45,Crystal Palace,Southampton,Away,1,1,1,D,St Mary's Stadium,Andy Madley,30158
+296,30,2025-04-02,Wed,19:45,Bournemouth,Ipswich Town,Home,1,2,0,L,Vitality Stadium,Robert Jones,11192
+296,30,2025-04-02,Wed,19:45,Ipswich Town,Bournemouth,Away,2,1,3,W,Vitality Stadium,Robert Jones,11192
+297,30,2025-04-02,Wed,19:45,Brighton,Aston Villa,Home,0,3,0,L,The American Express Stadium,Stuart Attwell,27895
+297,30,2025-04-02,Wed,19:45,Aston Villa,Brighton,Away,3,0,3,W,The American Express Stadium,Stuart Attwell,27895
+298,30,2025-04-02,Wed,20:00,Liverpool,Everton,Home,1,0,3,W,Anfield,Samuel Barrott,60457
+298,30,2025-04-02,Wed,20:00,Everton,Liverpool,Away,0,1,0,L,Anfield,Samuel Barrott,60457
+299,30,2025-04-03,Thu,20:00,Chelsea,Tottenham,Home,1,0,3,W,Stamford Bridge,Craig Pawson,39852
+299,30,2025-04-03,Thu,20:00,Tottenham,Chelsea,Away,0,1,0,L,Stamford Bridge,Craig Pawson,39852
+300,31,2025-04-05,Sat,12:30,Everton,Arsenal,Home,1,1,1,D,Goodison Park,Darren England,39316
+300,31,2025-04-05,Sat,12:30,Arsenal,Everton,Away,1,1,1,D,Goodison Park,Darren England,39316
+301,31,2025-04-05,Sat,15:00,Crystal Palace,Brighton,Home,2,1,3,W,Selhurst Park,Anthony Taylor,24564
+301,31,2025-04-05,Sat,15:00,Brighton,Crystal Palace,Away,1,2,0,L,Selhurst Park,Anthony Taylor,24564
+302,31,2025-04-05,Sat,15:00,Ipswich Town,Wolves,Home,1,2,0,L,Portman Road Stadium,Peter Bankes,29549
+302,31,2025-04-05,Sat,15:00,Wolves,Ipswich Town,Away,2,1,3,W,Portman Road Stadium,Peter Bankes,29549
+303,31,2025-04-05,Sat,15:00,West Ham,Bournemouth,Home,2,2,1,D,London Stadium,Tim Robinson,62459
+303,31,2025-04-05,Sat,15:00,Bournemouth,West Ham,Away,2,2,1,D,London Stadium,Tim Robinson,62459
+304,31,2025-04-05,Sat,17:30,Aston Villa,Nott'ham Forest,Home,2,1,3,W,Villa Park,Simon Hooper,42743
+304,31,2025-04-05,Sat,17:30,Nott'ham Forest,Aston Villa,Away,1,2,0,L,Villa Park,Simon Hooper,42743
+305,31,2025-04-06,Sun,14:00,Fulham,Liverpool,Home,3,2,3,W,Craven Cottage,Chris Kavanagh,27770
+305,31,2025-04-06,Sun,14:00,Liverpool,Fulham,Away,2,3,0,L,Craven Cottage,Chris Kavanagh,27770
+306,31,2025-04-06,Sun,14:00,Brentford,Chelsea,Home,0,0,1,D,Gtech Community Stadium,Michael Oliver,17183
+306,31,2025-04-06,Sun,14:00,Chelsea,Brentford,Away,0,0,1,D,Gtech Community Stadium,Michael Oliver,17183
+307,31,2025-04-06,Sun,14:00,Tottenham,Southampton,Home,3,1,3,W,Tottenham Hotspur Stadium,Michael Salisbury,60984
+307,31,2025-04-06,Sun,14:00,Southampton,Tottenham,Away,1,3,0,L,Tottenham Hotspur Stadium,Michael Salisbury,60984
+308,31,2025-04-06,Sun,16:30,Manchester Utd,Manchester City,Home,0,0,1,D,Old Trafford,John Brooks,73738
+308,31,2025-04-06,Sun,16:30,Manchester City,Manchester Utd,Away,0,0,1,D,Old Trafford,John Brooks,73738
+309,31,2025-04-07,Mon,20:00,Leicester City,Newcastle Utd,Home,0,3,0,L,King Power Stadium,Robert Jones,30403
+309,31,2025-04-07,Mon,20:00,Newcastle Utd,Leicester City,Away,3,0,3,W,King Power Stadium,Robert Jones,30403
+310,32,2025-04-12,Sat,12:30,Manchester City,Crystal Palace,Home,5,2,3,W,Etihad Stadium,Jarred Gillett,52489
+310,32,2025-04-12,Sat,12:30,Crystal Palace,Manchester City,Away,2,5,0,L,Etihad Stadium,Jarred Gillett,52489
+311,32,2025-04-12,Sat,15:00,Brighton,Leicester City,Home,2,2,1,D,The American Express Stadium,Darren Bond,31150
+311,32,2025-04-12,Sat,15:00,Leicester City,Brighton,Away,2,2,1,D,The American Express Stadium,Darren Bond,31150
+312,32,2025-04-12,Sat,15:00,Southampton,Aston Villa,Home,0,3,0,L,St Mary's Stadium,Thomas Bramall,30199
+312,32,2025-04-12,Sat,15:00,Aston Villa,Southampton,Away,3,0,3,W,St Mary's Stadium,Thomas Bramall,30199
+313,32,2025-04-12,Sat,15:00,Nott'ham Forest,Everton,Home,0,1,0,L,The City Ground,Craig Pawson,30199
+313,32,2025-04-12,Sat,15:00,Everton,Nott'ham Forest,Away,1,0,3,W,The City Ground,Craig Pawson,30199
+314,32,2025-04-12,Sat,17:30,Arsenal,Brentford,Home,1,1,1,D,Emirates Stadium,Simon Hooper,60184
+314,32,2025-04-12,Sat,17:30,Brentford,Arsenal,Away,1,1,1,D,Emirates Stadium,Simon Hooper,60184
+315,32,2025-04-13,Sun,14:00,Liverpool,West Ham,Home,2,1,3,W,Anfield,Andy Madley,60376
+315,32,2025-04-13,Sun,14:00,West Ham,Liverpool,Away,1,2,0,L,Anfield,Andy Madley,60376
+316,32,2025-04-13,Sun,14:00,Chelsea,Ipswich Town,Home,2,2,1,D,Stamford Bridge,Stuart Attwell,39805
+316,32,2025-04-13,Sun,14:00,Ipswich Town,Chelsea,Away,2,2,1,D,Stamford Bridge,Stuart Attwell,39805
+317,32,2025-04-13,Sun,14:00,Wolves,Tottenham,Home,4,2,3,W,Molineux Stadium,Anthony Taylor,31463
+317,32,2025-04-13,Sun,14:00,Tottenham,Wolves,Away,2,4,0,L,Molineux Stadium,Anthony Taylor,31463
+318,32,2025-04-13,Sun,16:30,Newcastle Utd,Manchester Utd,Home,4,1,3,W,St James' Park,Chris Kavanagh,52252
+318,32,2025-04-13,Sun,16:30,Manchester Utd,Newcastle Utd,Away,1,4,0,L,St James' Park,Chris Kavanagh,52252
+319,32,2025-04-14,Mon,20:00,Bournemouth,Fulham,Home,1,0,3,W,Vitality Stadium,Michael Oliver,11195
+319,32,2025-04-14,Mon,20:00,Fulham,Bournemouth,Away,0,1,0,L,Vitality Stadium,Michael Oliver,11195
+320,29,2025-04-16,Wed,19:30,Newcastle Utd,Crystal Palace,Home,5,0,3,W,St James' Park,Darren England,52197
+320,29,2025-04-16,Wed,19:30,Crystal Palace,Newcastle Utd,Away,0,5,0,L,St James' Park,Darren England,52197
+321,33,2025-04-19,Sat,15:00,Everton,Manchester City,Home,0,2,0,L,Goodison Park,Simon Hooper,39332
+321,33,2025-04-19,Sat,15:00,Manchester City,Everton,Away,2,0,3,W,Goodison Park,Simon Hooper,39332
+322,33,2025-04-19,Sat,15:00,West Ham,Southampton,Home,1,1,1,D,London Stadium,Andrew Kitchen,62461
+322,33,2025-04-19,Sat,15:00,Southampton,West Ham,Away,1,1,1,D,London Stadium,Andrew Kitchen,62461
+323,33,2025-04-19,Sat,15:00,Crystal Palace,Bournemouth,Home,0,0,1,D,Selhurst Park,Samuel Barrott,25185
+323,33,2025-04-19,Sat,15:00,Bournemouth,Crystal Palace,Away,0,0,1,D,Selhurst Park,Samuel Barrott,25185
+324,33,2025-04-19,Sat,15:00,Brentford,Brighton,Home,4,2,3,W,Gtech Community Stadium,Tim Robinson,17083
+324,33,2025-04-19,Sat,15:00,Brighton,Brentford,Away,2,4,0,L,Gtech Community Stadium,Tim Robinson,17083
+325,33,2025-04-19,Sat,17:30,Aston Villa,Newcastle Utd,Home,4,1,3,W,Villa Park,Jarred Gillett,42618
+325,33,2025-04-19,Sat,17:30,Newcastle Utd,Aston Villa,Away,1,4,0,L,Villa Park,Jarred Gillett,42618
+326,33,2025-04-20,Sun,14:00,Fulham,Chelsea,Home,1,2,0,L,Craven Cottage,Anthony Taylor,27712
+326,33,2025-04-20,Sun,14:00,Chelsea,Fulham,Away,2,1,3,W,Craven Cottage,Anthony Taylor,27712
+327,33,2025-04-20,Sun,14:00,Ipswich Town,Arsenal,Home,0,4,0,L,Portman Road Stadium,Chris Kavanagh,29549
+327,33,2025-04-20,Sun,14:00,Arsenal,Ipswich Town,Away,4,0,3,W,Portman Road Stadium,Chris Kavanagh,29549
+328,33,2025-04-20,Sun,14:00,Manchester Utd,Wolves,Home,0,1,0,L,Old Trafford,Robert Jones,73819
+328,33,2025-04-20,Sun,14:00,Wolves,Manchester Utd,Away,1,0,3,W,Old Trafford,Robert Jones,73819
+329,33,2025-04-20,Sun,16:30,Leicester City,Liverpool,Home,0,1,0,L,King Power Stadium,Stuart Attwell,30402
+329,33,2025-04-20,Sun,16:30,Liverpool,Leicester City,Away,1,0,3,W,King Power Stadium,Stuart Attwell,30402
+330,33,2025-04-21,Mon,20:00,Tottenham,Nott'ham Forest,Home,1,2,0,L,Tottenham Hotspur Stadium,Peter Bankes,59314
+330,33,2025-04-21,Mon,20:00,Nott'ham Forest,Tottenham,Away,2,1,3,W,Tottenham Hotspur Stadium,Peter Bankes,59314
+331,34,2025-04-22,Tue,20:00,Manchester City,Aston Villa,Home,2,1,3,W,Etihad Stadium,Craig Pawson,51834
+331,34,2025-04-22,Tue,20:00,Aston Villa,Manchester City,Away,1,2,0,L,Etihad Stadium,Craig Pawson,51834
+332,34,2025-04-23,Wed,20:00,Arsenal,Crystal Palace,Home,2,2,1,D,Emirates Stadium,Michael Salisbury,60167
+332,34,2025-04-23,Wed,20:00,Crystal Palace,Arsenal,Away,2,2,1,D,Emirates Stadium,Michael Salisbury,60167
+333,34,2025-04-26,Sat,12:30,Chelsea,Everton,Home,1,0,3,W,Stamford Bridge,Chris Kavanagh,39894
+333,34,2025-04-26,Sat,12:30,Everton,Chelsea,Away,0,1,0,L,Stamford Bridge,Chris Kavanagh,39894
+334,34,2025-04-26,Sat,15:00,Brighton,West Ham,Home,3,2,3,W,The American Express Stadium,Darren England,31499
+334,34,2025-04-26,Sat,15:00,West Ham,Brighton,Away,2,3,0,L,The American Express Stadium,Darren England,31499
+335,34,2025-04-26,Sat,15:00,Wolves,Leicester City,Home,3,0,3,W,Molineux Stadium,Samuel Barrott,31518
+335,34,2025-04-26,Sat,15:00,Leicester City,Wolves,Away,0,3,0,L,Molineux Stadium,Samuel Barrott,31518
+336,34,2025-04-26,Sat,15:00,Southampton,Fulham,Home,1,2,0,L,St Mary's Stadium,Tony Harrington,28946
+336,34,2025-04-26,Sat,15:00,Fulham,Southampton,Away,2,1,3,W,St Mary's Stadium,Tony Harrington,28946
+337,34,2025-04-26,Sat,15:00,Newcastle Utd,Ipswich Town,Home,3,0,3,W,St James' Park,Michael Salisbury,52171
+337,34,2025-04-26,Sat,15:00,Ipswich Town,Newcastle Utd,Away,0,3,0,L,St James' Park,Michael Salisbury,52171
+338,34,2025-04-27,Sun,14:00,Bournemouth,Manchester Utd,Home,1,1,1,D,Vitality Stadium,Peter Bankes,11241
+338,34,2025-04-27,Sun,14:00,Manchester Utd,Bournemouth,Away,1,1,1,D,Vitality Stadium,Peter Bankes,11241
+339,34,2025-04-27,Sun,16:30,Liverpool,Tottenham,Home,5,1,3,W,Anfield,Thomas Bramall,60415
+339,34,2025-04-27,Sun,16:30,Tottenham,Liverpool,Away,1,5,0,L,Anfield,Thomas Bramall,60415
+340,34,2025-05-01,Thu,19:30,Nott'ham Forest,Brentford,Home,0,2,0,L,The City Ground,Darren England,29040
+340,34,2025-05-01,Thu,19:30,Brentford,Nott'ham Forest,Away,2,0,3,W,The City Ground,Darren England,29040
+341,35,2025-05-02,Fri,20:00,Manchester City,Wolves,Home,1,0,3,W,Etihad Stadium,Peter Bankes,53282
+341,35,2025-05-02,Fri,20:00,Wolves,Manchester City,Away,0,1,0,L,Etihad Stadium,Peter Bankes,53282
+342,35,2025-05-03,Sat,12:30,Aston Villa,Fulham,Home,1,0,3,W,Villa Park,Robert Jones,42515
+342,35,2025-05-03,Sat,12:30,Fulham,Aston Villa,Away,0,1,0,L,Villa Park,Robert Jones,42515
+343,35,2025-05-03,Sat,15:00,Leicester City,Southampton,Home,2,0,3,W,King Power Stadium,David Webb,31240
+343,35,2025-05-03,Sat,15:00,Southampton,Leicester City,Away,0,2,0,L,King Power Stadium,David Webb,31240
+344,35,2025-05-03,Sat,15:00,Everton,Ipswich Town,Home,2,2,1,D,Goodison Park,Lewis Smith,39305
+344,35,2025-05-03,Sat,15:00,Ipswich Town,Everton,Away,2,2,1,D,Goodison Park,Lewis Smith,39305
+345,35,2025-05-03,Sat,17:30,Arsenal,Bournemouth,Home,1,2,0,L,Emirates Stadium,Jarred Gillett,60110
+345,35,2025-05-03,Sat,17:30,Bournemouth,Arsenal,Away,2,1,3,W,Emirates Stadium,Jarred Gillett,60110
+346,35,2025-05-04,Sun,14:00,Brighton,Newcastle Utd,Home,1,1,1,D,The American Express Stadium,Craig Pawson,31580
+346,35,2025-05-04,Sun,14:00,Newcastle Utd,Brighton,Away,1,1,1,D,The American Express Stadium,Craig Pawson,31580
+347,35,2025-05-04,Sun,14:00,West Ham,Tottenham,Home,1,1,1,D,London Stadium,Michael Oliver,62468
+347,35,2025-05-04,Sun,14:00,Tottenham,West Ham,Away,1,1,1,D,London Stadium,Michael Oliver,62468
+348,35,2025-05-04,Sun,14:00,Brentford,Manchester Utd,Home,4,3,3,W,Gtech Community Stadium,Anthony Taylor,18915
+348,35,2025-05-04,Sun,14:00,Manchester Utd,Brentford,Away,3,4,0,L,Gtech Community Stadium,Anthony Taylor,18915
+349,35,2025-05-04,Sun,16:30,Chelsea,Liverpool,Home,3,1,3,W,Stamford Bridge,Simon Hooper,39829
+349,35,2025-05-04,Sun,16:30,Liverpool,Chelsea,Away,1,3,0,L,Stamford Bridge,Simon Hooper,39829
+350,35,2025-05-05,Mon,20:00,Crystal Palace,Nott'ham Forest,Home,1,1,1,D,Selhurst Park,Andy Madley,25096
+350,35,2025-05-05,Mon,20:00,Nott'ham Forest,Crystal Palace,Away,1,1,1,D,Selhurst Park,Andy Madley,25096
+351,36,2025-05-10,Sat,15:00,Ipswich Town,Brentford,Home,0,1,0,L,Portman Road Stadium,Samuel Barrott,29511
+351,36,2025-05-10,Sat,15:00,Brentford,Ipswich Town,Away,1,0,3,W,Portman Road Stadium,Samuel Barrott,29511
+352,36,2025-05-10,Sat,15:00,Fulham,Everton,Home,1,3,0,L,Craven Cottage,Darren England,27653
+352,36,2025-05-10,Sat,15:00,Everton,Fulham,Away,3,1,3,W,Craven Cottage,Darren England,27653
+353,36,2025-05-10,Sat,15:00,Wolves,Brighton,Home,0,2,0,L,Molineux Stadium,Michael Oliver,31279
+353,36,2025-05-10,Sat,15:00,Brighton,Wolves,Away,2,0,3,W,Molineux Stadium,Michael Oliver,31279
+354,36,2025-05-10,Sat,15:00,Southampton,Manchester City,Home,0,0,1,D,St Mary's Stadium,Tim Robinson,30937
+354,36,2025-05-10,Sat,15:00,Manchester City,Southampton,Away,0,0,1,D,St Mary's Stadium,Tim Robinson,30937
+355,36,2025-05-10,Sat,17:30,Bournemouth,Aston Villa,Home,0,1,0,L,Vitality Stadium,Stuart Attwell,11187
+355,36,2025-05-10,Sat,17:30,Aston Villa,Bournemouth,Away,1,0,3,W,Vitality Stadium,Stuart Attwell,11187
+356,36,2025-05-11,Sun,12:00,Newcastle Utd,Chelsea,Home,2,0,3,W,St James' Park,John Brooks,52231
+356,36,2025-05-11,Sun,12:00,Chelsea,Newcastle Utd,Away,0,2,0,L,St James' Park,John Brooks,52231
+357,36,2025-05-11,Sun,14:15,Nott'ham Forest,Leicester City,Home,2,2,1,D,The City Ground,Tony Harrington,30245
+357,36,2025-05-11,Sun,14:15,Leicester City,Nott'ham Forest,Away,2,2,1,D,The City Ground,Tony Harrington,30245
+358,36,2025-05-11,Sun,14:15,Tottenham,Crystal Palace,Home,0,2,0,L,Tottenham Hotspur Stadium,Chris Kavanagh,60254
+358,36,2025-05-11,Sun,14:15,Crystal Palace,Tottenham,Away,2,0,3,W,Tottenham Hotspur Stadium,Chris Kavanagh,60254
+359,36,2025-05-11,Sun,14:15,Manchester Utd,West Ham,Home,0,2,0,L,Old Trafford,Jarred Gillett,73804
+359,36,2025-05-11,Sun,14:15,West Ham,Manchester Utd,Away,2,0,3,W,Old Trafford,Jarred Gillett,73804
+360,36,2025-05-11,Sun,16:30,Liverpool,Arsenal,Home,2,2,1,D,Anfield,Anthony Taylor,60324
+360,36,2025-05-11,Sun,16:30,Arsenal,Liverpool,Away,2,2,1,D,Anfield,Anthony Taylor,60324
+361,37,2025-05-16,Fri,19:30,Aston Villa,Tottenham,Home,2,0,3,W,Villa Park,Peter Bankes,42239
+361,37,2025-05-16,Fri,19:30,Tottenham,Aston Villa,Away,0,2,0,L,Villa Park,Peter Bankes,42239
+362,37,2025-05-16,Fri,20:15,Chelsea,Manchester Utd,Home,1,0,3,W,Stamford Bridge,Chris Kavanagh,39849
+362,37,2025-05-16,Fri,20:15,Manchester Utd,Chelsea,Away,0,1,0,L,Stamford Bridge,Chris Kavanagh,39849
+363,37,2025-05-18,Sun,12:00,Everton,Southampton,Home,2,0,3,W,Goodison Park,Michael Oliver,39201
+363,37,2025-05-18,Sun,12:00,Southampton,Everton,Away,0,2,0,L,Goodison Park,Michael Oliver,39201
+364,37,2025-05-18,Sun,14:15,West Ham,Nott'ham Forest,Home,1,2,0,L,London Stadium,Samuel Barrott,
+364,37,2025-05-18,Sun,14:15,Nott'ham Forest,West Ham,Away,2,1,3,W,London Stadium,Samuel Barrott,
+365,37,2025-05-18,Sun,15:00,Brentford,Fulham,Home,2,3,0,L,Gtech Community Stadium,Jarred Gillett,17136
+365,37,2025-05-18,Sun,15:00,Fulham,Brentford,Away,3,2,3,W,Gtech Community Stadium,Jarred Gillett,17136
+366,37,2025-05-18,Sun,15:00,Leicester City,Ipswich Town,Home,2,0,3,W,King Power Stadium,Andrew Kitchen,
+366,37,2025-05-18,Sun,15:00,Ipswich Town,Leicester City,Away,0,2,0,L,King Power Stadium,Andrew Kitchen,
+367,37,2025-05-18,Sun,16:30,Arsenal,Newcastle Utd,Home,1,0,3,W,Emirates Stadium,Simon Hooper,60160
+367,37,2025-05-18,Sun,16:30,Newcastle Utd,Arsenal,Away,0,1,0,L,Emirates Stadium,Simon Hooper,60160
+368,37,2025-05-19,Mon,20:00,Brighton,Liverpool,Home,3,2,3,W,The American Express Stadium,Andy Madley,
+368,37,2025-05-19,Mon,20:00,Liverpool,Brighton,Away,2,3,0,L,The American Express Stadium,Andy Madley,
+369,37,2025-05-20,Tue,20:00,Manchester City,Bournemouth,Home,3,1,3,W,Etihad Stadium,Thomas Bramall,
+369,37,2025-05-20,Tue,20:00,Bournemouth,Manchester City,Away,1,3,0,L,Etihad Stadium,Thomas Bramall,
+370,37,2025-05-20,Tue,20:00,Crystal Palace,Wolves,Home,4,2,3,W,Selhurst Park,David Webb,24766
+370,37,2025-05-20,Tue,20:00,Wolves,Crystal Palace,Away,2,4,0,L,Selhurst Park,David Webb,24766
+371,38,2025-05-25,Sun,16:00,Manchester Utd,Aston Villa,Home,2,0,3,W,Old Trafford,Thomas Bramall,73839
+371,38,2025-05-25,Sun,16:00,Aston Villa,Manchester Utd,Away,0,2,0,L,Old Trafford,Thomas Bramall,73839
+372,38,2025-05-25,Sun,16:00,Ipswich Town,West Ham,Home,1,3,0,L,Portman Road Stadium,Tim Robinson,29771
+372,38,2025-05-25,Sun,16:00,West Ham,Ipswich Town,Away,3,1,3,W,Portman Road Stadium,Tim Robinson,29771
+373,38,2025-05-25,Sun,16:00,Wolves,Brentford,Home,1,1,1,D,Molineux Stadium,Craig Pawson,31382
+373,38,2025-05-25,Sun,16:00,Brentford,Wolves,Away,1,1,1,D,Molineux Stadium,Craig Pawson,31382
+374,38,2025-05-25,Sun,16:00,Southampton,Arsenal,Home,1,2,0,L,St Mary's Stadium,Darren Bond,31289
+374,38,2025-05-25,Sun,16:00,Arsenal,Southampton,Away,2,1,3,W,St Mary's Stadium,Darren Bond,31289
+375,38,2025-05-25,Sun,16:00,Liverpool,Crystal Palace,Home,1,1,1,D,Anfield,Darren England,60382
+375,38,2025-05-25,Sun,16:00,Crystal Palace,Liverpool,Away,1,1,1,D,Anfield,Darren England,60382
+376,38,2025-05-25,Sun,16:00,Nott'ham Forest,Chelsea,Home,0,1,0,L,The City Ground,Anthony Taylor,30263
+376,38,2025-05-25,Sun,16:00,Chelsea,Nott'ham Forest,Away,1,0,3,W,The City Ground,Anthony Taylor,30263
+377,38,2025-05-25,Sun,16:00,Fulham,Manchester City,Home,0,2,0,L,Craven Cottage,Andrew Madley,27671
+377,38,2025-05-25,Sun,16:00,Manchester City,Fulham,Away,2,0,3,W,Craven Cottage,Andrew Madley,27671
+378,38,2025-05-25,Sun,16:00,Newcastle Utd,Everton,Home,0,1,0,L,St James' Park,Tony Harrington,52221
+378,38,2025-05-25,Sun,16:00,Everton,Newcastle Utd,Away,1,0,3,W,St James' Park,Tony Harrington,52221
+379,38,2025-05-25,Sun,16:00,Bournemouth,Leicester City,Home,2,0,3,W,Vitality Stadium,Lewis Smith,11238
+379,38,2025-05-25,Sun,16:00,Leicester City,Bournemouth,Away,0,2,0,L,Vitality Stadium,Lewis Smith,11238
+380,38,2025-05-25,Sun,16:00,Tottenham,Brighton,Home,1,4,0,L,Tottenham Hotspur Stadium,Robert Jones,61449
+380,38,2025-05-25,Sun,16:00,Brighton,Tottenham,Away,4,1,3,W,Tottenham Hotspur Stadium,Robert Jones,61449
